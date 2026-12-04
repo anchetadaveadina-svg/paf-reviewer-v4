@@ -1,0 +1,4183 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "questions": [
+    {
+      "c": "cc",
+      "q": "The PAF mandate is to organize, train, equip and maintain forces to conduct ___ air operations.",
+      "o": [
+        "ceremonial",
+        "prompt and sustained",
+        "defensive only",
+        "limited and temporary"
+      ],
+      "a": 1,
+      "tl": "Ayon sa orihinal na reviewer, tungkulin ng PAF na mag-organisa, magsanay, magbigay ng kagamitan at magpanatili ng mga puwersa upang magsagawa ng anong uri ng operasyong panghimpapawid?",
+      "ot": [
+        "seremonyal",
+        "agaran at tuloy-tuloy",
+        "depensibo lamang",
+        "limitado at pansamantala"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 0
+    },
+    {
+      "c": "cc",
+      "q": "Which phrase is the PAF vision?",
+      "o": [
+        "The strongest air power in Asia",
+        "A professional and competent Air Force responsive to national security and development",
+        "Defenders of the skies at any cost",
+        "A modern force for regional peace"
+      ],
+      "a": 1,
+      "tl": "Alin ang vision ng PAF ayon sa orihinal na reviewer?",
+      "ot": [
+        "The strongest air power in Asia",
+        "A professional and competent Air Force responsive to national security and development",
+        "Defenders of the skies at any cost",
+        "A modern force for regional peace"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 1
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Which office handles the Disposition of Offenses under the Delineation of Functions?",
+      "o": [
+        "PAF Finance Center",
+        "Office of the Air Judge Advocate",
+        "OESPA",
+        "Air Force Dental Service"
+      ],
+      "a": 2,
+      "tl": "[Reviewer ng Charter 2019] Aling tanggapan ang humahawak ng Disposition of Offenses sa ilalim ng Delineation of Functions?",
+      "ot": [
+        "PAF Finance Center",
+        "Office of the Air Judge Advocate",
+        "OESPA",
+        "Air Force Dental Service"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 2
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Who may avail of the OESPA Disposition of Offenses service?",
+      "o": [
+        "All PAF personnel and civilian employees",
+        "Civilians only",
+        "Officers only",
+        "Retired personnel only"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Sino ang maaaring gumamit ng serbisyo ng OESPA Disposition of Offenses?",
+      "ot": [
+        "Lahat ng PAF personnel at civilian employees",
+        "Sibilyan lamang",
+        "Opisyal lamang",
+        "Retiradong personnel lamang"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 3
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] How long does the Duty Investigator take to receive and log a complaint?",
+      "o": [
+        "5 working days",
+        "1 hour",
+        "2 minutes",
+        "2 hours"
+      ],
+      "a": 2,
+      "tl": "[Reviewer ng Charter 2019] Gaano katagal ang pagtanggap at pagtatala ng reklamo ng Duty Investigator?",
+      "ot": [
+        "5 araw ng trabaho",
+        "1 oras",
+        "2 minuto",
+        "2 oras"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 4
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Within how many working days must the complainant submit affidavits and supporting documents?",
+      "o": [
+        "10",
+        "7",
+        "15",
+        "5"
+      ],
+      "a": 3,
+      "tl": "[Reviewer ng Charter 2019] Sa loob ng ilang araw ng trabaho dapat isumite ng nagrereklamo ang mga affidavit at kaugnay na dokumento?",
+      "ot": [
+        "10",
+        "7",
+        "15",
+        "5"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 5
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Within how many working days must the respondent submit a Counter-Affidavit if mediation fails?",
+      "o": [
+        "10",
+        "5",
+        "60",
+        "14"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Sa loob ng ilang araw ng trabaho dapat isumite ng respondent ang Counter-Affidavit kapag nabigo ang mediation?",
+      "ot": [
+        "10",
+        "5",
+        "60",
+        "14"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 6
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] How many working days are allotted to summon the respondent for mediation in the Luzon area?",
+      "o": [
+        "7",
+        "5",
+        "2",
+        "14"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Ilang araw ng trabaho ang nakalaan sa pagpapatawag sa respondent para sa mediation sa Luzon?",
+      "ot": [
+        "7",
+        "5",
+        "2",
+        "14"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 7
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] What are the fees to be paid for the OESPA Disposition of Offenses service?",
+      "o": [
+        "Only for civilians",
+        "Fixed filing fee",
+        "Depends on the offense",
+        "None"
+      ],
+      "a": 3,
+      "tl": "[Reviewer ng Charter 2019] Ano ang bayad para sa serbisyo ng OESPA Disposition of Offenses?",
+      "ot": [
+        "Para lamang sa sibilyan",
+        "Nakatakdang bayad",
+        "Depende sa paglabag",
+        "Wala"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 8
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Who approves or disapproves the SDF for the case recommendation?",
+      "o": [
+        "Investigator on case",
+        "Duty Investigator",
+        "CG, PAF",
+        "Air Force Adjutant"
+      ],
+      "a": 2,
+      "tl": "[Reviewer ng Charter 2019] Sino ang nag-aapruba o tumatanggi sa SDF para sa rekomendasyon ng kaso?",
+      "ot": [
+        "Investigator on case",
+        "Duty Investigator",
+        "CG, PAF",
+        "Air Force Adjutant"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 9
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Which office issues the OAJA Clearance/Certification?",
+      "o": [
+        "Office of the Air Force Provost Marshal",
+        "Office of the Air Judge Advocate",
+        "Air Force Medical Service",
+        "OA-7"
+      ],
+      "a": 1,
+      "tl": "[Reviewer ng Charter 2019] Aling tanggapan ang nagbibigay ng OAJA Clearance/Certification?",
+      "ot": [
+        "Office of the Air Force Provost Marshal",
+        "Office of the Air Judge Advocate",
+        "Air Force Medical Service",
+        "OA-7"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 10
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] The Financial Institution Loan Monitoring System (FILMS) is a service of the ___.",
+      "o": [
+        "5213th Base Services Squadron",
+        "Office of the Air Force Adjutant",
+        "PAF Finance Center",
+        "Air Force Dental Service"
+      ],
+      "a": 2,
+      "tl": "[Reviewer ng Charter 2019] Ang Financial Institution Loan Monitoring System (FILMS) ay serbisyo ng anong tanggapan?",
+      "ot": [
+        "5213th Base Services Squadron",
+        "Office of the Air Force Adjutant",
+        "PAF Finance Center",
+        "Air Force Dental Service"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 11
+    },
+    {
+      "c": "v",
+      "q": "Choose the synonym of DILIGENT.",
+      "o": [
+        "Quiet",
+        "Careless",
+        "Brave",
+        "Hardworking"
+      ],
+      "a": 3,
+      "tl": "Piliin ang kasingkahulugan sa Ingles ng DILIGENT.",
+      "ot": [
+        "Quiet",
+        "Careless",
+        "Brave",
+        "Hardworking"
+      ],
+      "e": "Diligent means hardworking.",
+      "et": "Ang diligent ay masipag.",
+      "id": 12
+    },
+    {
+      "c": "v",
+      "q": "Choose the antonym of SCARCE.",
+      "o": [
+        "Costly",
+        "Rare",
+        "Abundant",
+        "Limited"
+      ],
+      "a": 2,
+      "tl": "Piliin ang kasalungat sa Ingles ng SCARCE.",
+      "ot": [
+        "Costly",
+        "Rare",
+        "Abundant",
+        "Limited"
+      ],
+      "e": "Scarce means in short supply; abundant is its opposite.",
+      "et": "Ang scarce ay kakaunti; kabaligtaran nito ang abundant o sagana.",
+      "id": 13
+    },
+    {
+      "c": "v",
+      "q": "Pilot is to aircraft as driver is to ___.",
+      "o": [
+        "vehicle",
+        "license",
+        "engine",
+        "road"
+      ],
+      "a": 0,
+      "tl": "Ang piloto ay sa aircraft kung paanong ang driver ay sa ___.",
+      "ot": [
+        "vehicle",
+        "license",
+        "engine",
+        "road"
+      ],
+      "e": "A pilot operates an aircraft; a driver operates a vehicle.",
+      "et": "Ang piloto ay nagpapatakbo ng sasakyang panghimpapawid; ang driver ay nagpapatakbo ng sasakyan.",
+      "id": 14
+    },
+    {
+      "c": "v",
+      "q": "Which word is spelled correctly?",
+      "o": [
+        "Maintainance",
+        "Maintanance",
+        "Maintenance",
+        "Maintenence"
+      ],
+      "a": 2,
+      "tl": "Aling salitang Ingles ang tama ang baybay?",
+      "ot": [
+        "Maintainance",
+        "Maintanance",
+        "Maintenance",
+        "Maintenence"
+      ],
+      "e": "Maintenance is the correct spelling.",
+      "et": "Maintenance ang tamang baybay.",
+      "id": 15
+    },
+    {
+      "c": "v",
+      "q": "Neither the officer nor the airmen ___ late for formation.",
+      "o": [
+        "were",
+        "has been",
+        "is",
+        "was"
+      ],
+      "a": 0,
+      "tl": "Piliin ang wastong pandiwa sa pangungusap: Neither the officer nor the airmen ___ late for formation.",
+      "ot": [
+        "were",
+        "has been",
+        "is",
+        "was"
+      ],
+      "e": "The nearer subject, airmen, is plural.",
+      "et": "Maramihan ang mas malapit na simuno na airmen, kaya were.",
+      "id": 16
+    },
+    {
+      "c": "n",
+      "q": "What is 15% of 240?",
+      "o": [
+        "36",
+        "24",
+        "30",
+        "42"
+      ],
+      "a": 0,
+      "tl": "Magkano ang 15% ng 240?",
+      "ot": [
+        "36",
+        "24",
+        "30",
+        "42"
+      ],
+      "e": "0.15 × 240 = 36.",
+      "et": "0.15 × 240 = 36.",
+      "id": 17
+    },
+    {
+      "c": "a",
+      "q": "A plane flies 600 km in 2 hours. At the same speed, how far will it fly in 5 hours?",
+      "o": [
+        "1800 km",
+        "1200 km",
+        "1500 km",
+        "1000 km"
+      ],
+      "a": 2,
+      "tl": "Lumilipad ang eroplano nang 600 km sa 2 oras. Sa parehong bilis, gaano kalayo ito sa 5 oras?",
+      "ot": [
+        "1800 km",
+        "1200 km",
+        "1500 km",
+        "1000 km"
+      ],
+      "e": "600 ÷ 2 × 5 = 1,500 km.",
+      "et": "600 ÷ 2 × 5 = 1,500 km.",
+      "id": 18
+    },
+    {
+      "c": "n",
+      "q": "3/4 + 1/8 = ?",
+      "o": [
+        "5/8",
+        "1",
+        "7/8",
+        "4/12"
+      ],
+      "a": 2,
+      "tl": "Ano ang 3/4 + 1/8?",
+      "ot": [
+        "5/8",
+        "1",
+        "7/8",
+        "4/12"
+      ],
+      "e": "6/8 + 1/8 = 7/8.",
+      "et": "6/8 + 1/8 = 7/8.",
+      "id": 19
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 2, 6, 18, 54, ___",
+      "o": [
+        "162",
+        "148",
+        "216",
+        "108"
+      ],
+      "a": 0,
+      "tl": "Ano ang susunod? 2, 6, 18, 54, ___",
+      "ot": [
+        "162",
+        "148",
+        "216",
+        "108"
+      ],
+      "e": "Multiply by 3: 54 × 3 = 162.",
+      "et": "I-multiply sa 3: 54 × 3 = 162.",
+      "id": 20
+    },
+    {
+      "c": "a",
+      "q": "5 airmen finish a task in 12 days. How many days will 10 airmen need at the same individual work rate?",
+      "o": [
+        "6",
+        "8",
+        "24",
+        "10"
+      ],
+      "a": 0,
+      "tl": "Kung 5 airmen ang nakatatapos ng gawain sa 12 araw, ilang araw ang kailangan ng 10 airmen sa parehong bilis ng paggawa ng bawat isa?",
+      "ot": [
+        "6",
+        "8",
+        "24",
+        "10"
+      ],
+      "e": "5 × 12 ÷ 10 = 6 days.",
+      "et": "5 × 12 ÷ 10 = 6 araw.",
+      "id": 21
+    },
+    {
+      "c": "l",
+      "q": "All airmen undergo training. Juan is an airman. Therefore:",
+      "o": [
+        "Juan undergoes training",
+        "Juan is a pilot",
+        "Juan skips training",
+        "Juan is an officer"
+      ],
+      "a": 0,
+      "tl": "Lahat ng airmen ay sumasailalim sa pagsasanay. Si Juan ay airman. Ano ang konklusyon?",
+      "ot": [
+        "Sumasailalim si Juan sa pagsasanay",
+        "Piloto si Juan",
+        "Lumalaktaw si Juan sa pagsasanay",
+        "Opisyal si Juan"
+      ],
+      "e": "The general rule applies to Juan.",
+      "et": "Ang pangkalahatang tuntunin ay naaangkop kay Juan.",
+      "id": 22
+    },
+    {
+      "c": "l",
+      "q": "What comes next? A, C, E, G, ___",
+      "o": [
+        "H",
+        "I",
+        "K",
+        "J"
+      ],
+      "a": 1,
+      "tl": "Ano ang susunod? A, C, E, G, ___",
+      "ot": [
+        "H",
+        "I",
+        "K",
+        "J"
+      ],
+      "e": "Skip one letter each time.",
+      "et": "Laktawan ang isang letra sa bawat hakbang.",
+      "id": 23
+    },
+    {
+      "c": "l",
+      "q": "Which does not belong?",
+      "o": [
+        "Submarine",
+        "Fighter jet",
+        "Helicopter",
+        "Transport plane"
+      ],
+      "a": 0,
+      "tl": "Alin ang hindi kabilang sa pangkat?",
+      "ot": [
+        "Submarino",
+        "Fighter jet",
+        "Helikopter",
+        "Transport plane"
+      ],
+      "e": "A submarine operates underwater; the others are aircraft.",
+      "et": "Sa ilalim ng tubig umaandar ang submarino; sasakyang panghimpapawid ang iba.",
+      "id": 24
+    },
+    {
+      "c": "l",
+      "q": "If today is Wednesday, what day will it be 10 days from now?",
+      "o": [
+        "Thursday",
+        "Saturday",
+        "Friday",
+        "Sunday"
+      ],
+      "a": 1,
+      "tl": "Kung Miyerkules ngayon, anong araw pagkaraan ng 10 araw?",
+      "ot": [
+        "Huwebes",
+        "Sabado",
+        "Biyernes",
+        "Linggo"
+      ],
+      "e": "10 days = 7 + 3; Wednesday + 3 = Saturday.",
+      "et": "10 araw = 7 + 3; Miyerkules + 3 = Sabado.",
+      "id": 25
+    },
+    {
+      "c": "l",
+      "q": "No cadets are late. Ana is a cadet. Therefore:",
+      "o": [
+        "Ana is not a cadet",
+        "Ana is not late",
+        "Ana is late",
+        "Some cadets are late"
+      ],
+      "a": 1,
+      "tl": "Walang kadeteng huli. Si Ana ay kadete. Ano ang konklusyon?",
+      "ot": [
+        "Hindi kadete si Ana",
+        "Hindi huli si Ana",
+        "Huli si Ana",
+        "May mga kadeteng huli"
+      ],
+      "e": "Ana belongs to the group of cadets, none of whom are late.",
+      "et": "Kabilang si Ana sa mga kadete na walang nahuhuli.",
+      "id": 26
+    },
+    {
+      "c": "g",
+      "q": "What is the supreme law of the Philippines?",
+      "o": [
+        "Civil Code",
+        "Revised Penal Code",
+        "Administrative Code",
+        "1987 Constitution"
+      ],
+      "a": 3,
+      "tl": "Ano ang pinakamataas na batas ng Pilipinas?",
+      "ot": [
+        "Civil Code",
+        "Revised Penal Code",
+        "Administrative Code",
+        "1987 Constitution"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 27
+    },
+    {
+      "c": "g",
+      "q": "The three major services of the AFP are the Army, the Navy and the ___.",
+      "o": [
+        "Police",
+        "Coast Guard",
+        "Marines",
+        "Air Force"
+      ],
+      "a": 3,
+      "tl": "Ang tatlong pangunahing sangay ng AFP ay Army, Navy at ___.",
+      "ot": [
+        "Police",
+        "Coast Guard",
+        "Marines",
+        "Air Force"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 28
+    },
+    {
+      "c": "g",
+      "q": "Who is the Commander-in-Chief of the Armed Forces of the Philippines?",
+      "o": [
+        "The Secretary of National Defense",
+        "The President",
+        "The Senate President",
+        "The AFP Chief of Staff"
+      ],
+      "a": 1,
+      "tl": "Sino ang Commander-in-Chief ng AFP?",
+      "ot": [
+        "Kalihim ng Tanggulang Pambansa",
+        "Pangulo",
+        "Pangulo ng Senado",
+        "AFP Chief of Staff"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 29
+    },
+    {
+      "c": "g",
+      "q": "What is the national language of the Philippines?",
+      "o": [
+        "Tagalog only",
+        "English",
+        "Cebuano",
+        "Filipino"
+      ],
+      "a": 3,
+      "tl": "Ano ang pambansang wika ng Pilipinas?",
+      "ot": [
+        "Tagalog lamang",
+        "Ingles",
+        "Cebuano",
+        "Filipino"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 30
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Which office provides the 'Receiving of Complaint' service?",
+      "o": [
+        "Office of the Air Force Adjutant",
+        "PAF Finance Center",
+        "Air Force Dental Service",
+        "Office of the Air Force Provost Marshal"
+      ],
+      "a": 3,
+      "tl": "[Reviewer ng Charter 2019] Aling tanggapan ang nagbibigay ng serbisyong Receiving of Complaint?",
+      "ot": [
+        "Office of the Air Force Adjutant",
+        "PAF Finance Center",
+        "Air Force Dental Service",
+        "Office of the Air Force Provost Marshal"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 31
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] OA-7 is the Office of the Assistant Chief of Air Staff for ___.",
+      "o": [
+        "Civil-Military Operations",
+        "Logistics",
+        "Personnel",
+        "Intelligence"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Ang OA-7 ay Office of the Assistant Chief of Air Staff para sa ___.",
+      "ot": [
+        "Civil-Military Operations",
+        "Logistics",
+        "Personnel",
+        "Intelligence"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 32
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Which office issues the AFP Identification Card (AFPIC)?",
+      "o": [
+        "Office of the Air Force Adjutant",
+        "Office of the Air Judge Advocate",
+        "Air Force Medical Service",
+        "PAF Finance Center"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Aling tanggapan ang nag-iisyu ng AFP Identification Card (AFPIC)?",
+      "ot": [
+        "Office of the Air Force Adjutant",
+        "Office of the Air Judge Advocate",
+        "Air Force Medical Service",
+        "PAF Finance Center"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 33
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Cash Advance Processing is a service of the ___.",
+      "o": [
+        "OA-7",
+        "Air Force Dental Service",
+        "Office of the Air Force Provost Marshal",
+        "PAF Finance Center"
+      ],
+      "a": 3,
+      "tl": "[Reviewer ng Charter 2019] Ang Cash Advance Processing ay serbisyo ng ___.",
+      "ot": [
+        "OA-7",
+        "Air Force Dental Service",
+        "Office of the Air Force Provost Marshal",
+        "PAF Finance Center"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 34
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Radiology and Pharmacy services belong to the ___.",
+      "o": [
+        "Air Force Medical Service",
+        "OESPA",
+        "Air Force Dental Service",
+        "5213th Base Services Squadron"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Saang tanggapan kabilang ang Radiology at Pharmacy services?",
+      "ot": [
+        "Air Force Medical Service",
+        "OESPA",
+        "Air Force Dental Service",
+        "5213th Base Services Squadron"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 35
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] How many working days is the investigation stage upon filing of the complaint (OESPA)?",
+      "o": [
+        "7",
+        "60",
+        "30",
+        "15"
+      ],
+      "a": 1,
+      "tl": "[Reviewer ng Charter 2019] Ilang araw ng trabaho ang yugto ng imbestigasyon sa paghahain ng reklamo sa OESPA?",
+      "ot": [
+        "7",
+        "60",
+        "30",
+        "15"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 36
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Within how many working days can a decision on a complaint be appealed?",
+      "o": [
+        "7",
+        "15",
+        "60",
+        "5"
+      ],
+      "a": 1,
+      "tl": "[Reviewer ng Charter 2019] Sa loob ng ilang araw ng trabaho maaaring iapela ang desisyon sa reklamo?",
+      "ot": [
+        "7",
+        "15",
+        "60",
+        "5"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 37
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] What is the classification of the OESPA Disposition of Offenses transaction?",
+      "o": [
+        "Simple",
+        "Highly Technical",
+        "Routine",
+        "Complex"
+      ],
+      "a": 1,
+      "tl": "[Reviewer ng Charter 2019] Ano ang klasipikasyon ng transaksyon ng OESPA Disposition of Offenses?",
+      "ot": [
+        "Simple",
+        "Lubhang teknikal",
+        "Karaniwan",
+        "Komplikado"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 38
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] The OESPA Disposition of Offenses is what type of transaction?",
+      "o": [
+        "Government to Citizen",
+        "Government to Business",
+        "Government to Government",
+        "Citizen to Citizen"
+      ],
+      "a": 0,
+      "tl": "[Reviewer ng Charter 2019] Anong uri ng transaksyon ang OESPA Disposition of Offenses?",
+      "ot": [
+        "Pamahalaan sa mamamayan",
+        "Pamahalaan sa negosyo",
+        "Pamahalaan sa pamahalaan",
+        "Mamamayan sa mamamayan"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 39
+    },
+    {
+      "c": "cc",
+      "q": "[2019 Charter reviewer] Online application for Candidate Soldier is processed by the ___.",
+      "o": [
+        "PAF Finance Center",
+        "PAF Personnel Management Center",
+        "OESPA",
+        "Office of the Air Judge Advocate"
+      ],
+      "a": 1,
+      "tl": "[Reviewer ng Charter 2019] Aling tanggapan ang nagpoproseso ng online application para sa Candidate Soldier?",
+      "ot": [
+        "PAF Finance Center",
+        "PAF Personnel Management Center",
+        "OESPA",
+        "Office of the Air Judge Advocate"
+      ],
+      "e": "Answer retained from the original reviewer (2019 Charter material; verify current procedures).",
+      "et": "Sagot mula sa orihinal na reviewer (Charter 2019; tiyakin ang kasalukuyang proseso).",
+      "id": 40
+    },
+    {
+      "c": "m",
+      "q": "PAFGCT stands for ___.",
+      "o": [
+        "Philippine Air Force Group Command Test",
+        "Philippine Armed Forces General Classification Test",
+        "Philippine Air Force General Combat Training",
+        "Philippine Air Force General Classification Test"
+      ],
+      "a": 3,
+      "tl": "Ano ang buong kahulugan ng PAFGCT?",
+      "ot": [
+        "Philippine Air Force Group Command Test",
+        "Philippine Armed Forces General Classification Test",
+        "Philippine Air Force General Combat Training",
+        "Philippine Air Force General Classification Test"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 41
+    },
+    {
+      "c": "m",
+      "q": "AFPSAT stands for ___.",
+      "o": [
+        "Armed Forces Pilot Selection Aptitude Test",
+        "Air Force Personnel Skills Assessment Test",
+        "Armed Forces of the Philippines Service Aptitude Test",
+        "AFP Standard Admission Test"
+      ],
+      "a": 2,
+      "tl": "Ano ang buong kahulugan ng AFPSAT?",
+      "ot": [
+        "Armed Forces Pilot Selection Aptitude Test",
+        "Air Force Personnel Skills Assessment Test",
+        "Armed Forces of the Philippines Service Aptitude Test",
+        "AFP Standard Admission Test"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 42
+    },
+    {
+      "c": "m",
+      "q": "The Philippine Air Force Anniversary is celebrated on ___.",
+      "o": [
+        "March 22",
+        "June 12",
+        "July 1",
+        "December 8"
+      ],
+      "a": 2,
+      "tl": "Kailan ipinagdiriwang ang anibersaryo ng Philippine Air Force?",
+      "ot": [
+        "March 22",
+        "June 12",
+        "July 1",
+        "December 8"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 43
+    },
+    {
+      "c": "m",
+      "q": "Which is the entry-level commissioned officer rank?",
+      "o": [
+        "Second Lieutenant",
+        "Major",
+        "Colonel",
+        "Captain"
+      ],
+      "a": 0,
+      "tl": "Alin ang panimulang ranggo ng commissioned officer?",
+      "ot": [
+        "Second Lieutenant",
+        "Major",
+        "Colonel",
+        "Captain"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 44
+    },
+    {
+      "c": "m",
+      "q": "Which rank is directly above Captain?",
+      "o": [
+        "Major",
+        "Lieutenant Colonel",
+        "Colonel",
+        "First Lieutenant"
+      ],
+      "a": 0,
+      "tl": "Aling ranggo ang kasunod na mas mataas sa Captain?",
+      "ot": [
+        "Major",
+        "Lieutenant Colonel",
+        "Colonel",
+        "First Lieutenant"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 45
+    },
+    {
+      "c": "m",
+      "q": "Which is the highest officer rank among these?",
+      "o": [
+        "Brigadier General",
+        "Colonel",
+        "General",
+        "Lieutenant Colonel"
+      ],
+      "a": 2,
+      "tl": "Alin ang pinakamataas na ranggo ng opisyal sa mga pagpipilian?",
+      "ot": [
+        "Brigadier General",
+        "Colonel",
+        "General",
+        "Lieutenant Colonel"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 46
+    },
+    {
+      "c": "m",
+      "q": "The Articles of War of the Philippines is Commonwealth Act No. ___.",
+      "o": [
+        "1987",
+        "408",
+        "6713",
+        "9993"
+      ],
+      "a": 1,
+      "tl": "Ang Articles of War ng Pilipinas ay Commonwealth Act No. ___.",
+      "ot": [
+        "1987",
+        "408",
+        "6713",
+        "9993"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 47
+    },
+    {
+      "c": "m",
+      "q": "The Philippine Air Force is one of the major services of the ___.",
+      "o": [
+        "Bureau of Fire Protection",
+        "Philippine National Police",
+        "Armed Forces of the Philippines",
+        "Philippine Coast Guard"
+      ],
+      "a": 2,
+      "tl": "Ang PAF ay isa sa pangunahing sangay ng ___.",
+      "ot": [
+        "Bureau of Fire Protection",
+        "Philippine National Police",
+        "Armed Forces of the Philippines",
+        "Philippine Coast Guard"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 48
+    },
+    {
+      "c": "g",
+      "q": "Philippine Independence from Spain was proclaimed on ___.",
+      "o": [
+        "December 30, 1896",
+        "July 4, 1946",
+        "August 21, 1983",
+        "June 12, 1898"
+      ],
+      "a": 3,
+      "tl": "Kailan ipinahayag ang kalayaan ng Pilipinas mula sa Espanya?",
+      "ot": [
+        "December 30, 1896",
+        "July 4, 1946",
+        "August 21, 1983",
+        "June 12, 1898"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 49
+    },
+    {
+      "c": "g",
+      "q": "Which article of the 1987 Constitution is the Bill of Rights?",
+      "o": [
+        "Article III",
+        "Article XI",
+        "Article VII",
+        "Article I"
+      ],
+      "a": 0,
+      "tl": "Aling artikulo ng 1987 Constitution ang Bill of Rights?",
+      "ot": [
+        "Article III",
+        "Article XI",
+        "Article VII",
+        "Article I"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 50
+    },
+    {
+      "c": "g",
+      "q": "How many members does the Philippine Senate have?",
+      "o": [
+        "24",
+        "12",
+        "30",
+        "15"
+      ],
+      "a": 0,
+      "tl": "Ilan ang miyembro ng Senado ng Pilipinas?",
+      "ot": [
+        "24",
+        "12",
+        "30",
+        "15"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 51
+    },
+    {
+      "c": "g",
+      "q": "Who is widely recognized as the national hero of the Philippines?",
+      "o": [
+        "Jose Rizal",
+        "Andres Bonifacio",
+        "Emilio Aguinaldo",
+        "Apolinario Mabini"
+      ],
+      "a": 0,
+      "tl": "Sino ang karaniwang kinikilalang pambansang bayani ng Pilipinas?",
+      "ot": [
+        "Jose Rizal",
+        "Andres Bonifacio",
+        "Emilio Aguinaldo",
+        "Apolinario Mabini"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 52
+    },
+    {
+      "c": "g",
+      "q": "The Philippines is composed of about how many islands?",
+      "o": [
+        "3,107",
+        "10,000",
+        "5,000",
+        "7,641"
+      ],
+      "a": 3,
+      "tl": "Humigit-kumulang ilang isla ang bumubuo sa Pilipinas?",
+      "ot": [
+        "3,107",
+        "10,000",
+        "5,000",
+        "7,641"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 53
+    },
+    {
+      "c": "g",
+      "q": "RA 6713 is the Code of Conduct and Ethical Standards for ___.",
+      "o": [
+        "Police Officers only",
+        "Public Officials and Employees",
+        "Students",
+        "Private Employees"
+      ],
+      "a": 1,
+      "tl": "Ang RA 6713 ay Code of Conduct and Ethical Standards para sa ___.",
+      "ot": [
+        "Mga pulis lamang",
+        "Mga opisyal at empleyado ng pamahalaan",
+        "Mga estudyante",
+        "Mga pribadong empleyado"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 54
+    },
+    {
+      "c": "g",
+      "q": "How many justices make up the Supreme Court of the Philippines?",
+      "o": [
+        "9",
+        "11",
+        "7",
+        "15"
+      ],
+      "a": 3,
+      "tl": "Ilan ang mahistrado ng Korte Suprema ng Pilipinas?",
+      "ot": [
+        "9",
+        "11",
+        "7",
+        "15"
+      ],
+      "e": "Answer retained from the original reviewer.",
+      "et": "Sagot mula sa orihinal na reviewer.",
+      "id": 55
+    },
+    {
+      "c": "v",
+      "q": "Choose the synonym of VIGILANT.",
+      "o": [
+        "Lazy",
+        "Sleepy",
+        "Noisy",
+        "Watchful"
+      ],
+      "a": 3,
+      "tl": "Piliin ang kasingkahulugan sa Ingles ng VIGILANT.",
+      "ot": [
+        "Lazy",
+        "Sleepy",
+        "Noisy",
+        "Watchful"
+      ],
+      "e": "Vigilant means watchful.",
+      "et": "Ang vigilant ay mapagbantay.",
+      "id": 56
+    },
+    {
+      "c": "v",
+      "q": "Choose the antonym of ASCEND.",
+      "o": [
+        "Descend",
+        "Rise",
+        "Climb",
+        "Soar"
+      ],
+      "a": 0,
+      "tl": "Piliin ang kasalungat sa Ingles ng ASCEND.",
+      "ot": [
+        "Descend",
+        "Rise",
+        "Climb",
+        "Soar"
+      ],
+      "e": "Ascend means go up; descend means go down.",
+      "et": "Ang ascend ay umakyat; ang descend ay bumaba.",
+      "id": 57
+    },
+    {
+      "c": "v",
+      "q": "Hot is to cold as day is to ___.",
+      "o": [
+        "clock",
+        "morning",
+        "night",
+        "sun"
+      ],
+      "a": 2,
+      "tl": "Ang hot ay sa cold kung paanong ang day ay sa ___.",
+      "ot": [
+        "clock",
+        "morning",
+        "night",
+        "sun"
+      ],
+      "e": "Both pairs are opposites.",
+      "et": "Magkasalungat ang dalawang pares.",
+      "id": 58
+    },
+    {
+      "c": "v",
+      "q": "Which word is spelled correctly?",
+      "o": [
+        "Discipline",
+        "Disiplin",
+        "Disipline",
+        "Dicipline"
+      ],
+      "a": 0,
+      "tl": "Aling salitang Ingles ang tama ang baybay?",
+      "ot": [
+        "Discipline",
+        "Disiplin",
+        "Disipline",
+        "Dicipline"
+      ],
+      "e": "Discipline is the correct spelling.",
+      "et": "Discipline ang tamang baybay.",
+      "id": 59
+    },
+    {
+      "c": "v",
+      "q": "The squadron ___ ready for inspection.",
+      "o": [
+        "be",
+        "were",
+        "are",
+        "is"
+      ],
+      "a": 3,
+      "tl": "Piliin ang wastong pandiwa: The squadron ___ ready for inspection.",
+      "ot": [
+        "be",
+        "were",
+        "are",
+        "is"
+      ],
+      "e": "Squadron is treated as a singular unit here.",
+      "et": "Itinuturing na isahan ang squadron dito.",
+      "id": 60
+    },
+    {
+      "c": "n",
+      "q": "What is 2/5 of 150?",
+      "o": [
+        "75",
+        "30",
+        "50",
+        "60"
+      ],
+      "a": 3,
+      "tl": "Ano ang 2/5 ng 150?",
+      "ot": [
+        "75",
+        "30",
+        "50",
+        "60"
+      ],
+      "e": "150 × 2 ÷ 5 = 60.",
+      "et": "150 × 2 ÷ 5 = 60.",
+      "id": 61
+    },
+    {
+      "c": "n",
+      "q": "What is the average of 80, 90 and 100?",
+      "o": [
+        "100",
+        "95",
+        "85",
+        "90"
+      ],
+      "a": 3,
+      "tl": "Ano ang average ng 80, 90 at 100?",
+      "ot": [
+        "100",
+        "95",
+        "85",
+        "90"
+      ],
+      "e": "(80 + 90 + 100) ÷ 3 = 90.",
+      "et": "(80 + 90 + 100) ÷ 3 = 90.",
+      "id": 62
+    },
+    {
+      "c": "n",
+      "q": "If x + 7 = 19, what is x?",
+      "o": [
+        "14",
+        "26",
+        "12",
+        "11"
+      ],
+      "a": 2,
+      "tl": "Kung x + 7 = 19, ano ang x?",
+      "ot": [
+        "14",
+        "26",
+        "12",
+        "11"
+      ],
+      "e": "19 − 7 = 12.",
+      "et": "19 − 7 = 12.",
+      "id": 63
+    },
+    {
+      "c": "n",
+      "q": "What is 12 x 12?",
+      "o": [
+        "132",
+        "124",
+        "154",
+        "144"
+      ],
+      "a": 3,
+      "tl": "Ano ang 12 × 12?",
+      "ot": [
+        "132",
+        "124",
+        "154",
+        "144"
+      ],
+      "e": "12 × 12 = 144.",
+      "et": "12 × 12 = 144.",
+      "id": 64
+    },
+    {
+      "c": "a",
+      "q": "A jeep travels at 90 km/h for 3.5 hours. How far does it go?",
+      "o": [
+        "300 km",
+        "315 km",
+        "270 km",
+        "350 km"
+      ],
+      "a": 1,
+      "tl": "Ang jeep ay bumibiyahe nang 90 km/h sa loob ng 3.5 oras. Gaano kalayo ang narating?",
+      "ot": [
+        "300 km",
+        "315 km",
+        "270 km",
+        "350 km"
+      ],
+      "e": "90 × 3.5 = 315 km.",
+      "et": "90 × 3.5 = 315 km.",
+      "id": 65
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 3, 6, 12, 24, ___",
+      "o": [
+        "48",
+        "60",
+        "30",
+        "36"
+      ],
+      "a": 0,
+      "tl": "Ano ang susunod? 3, 6, 12, 24, ___",
+      "ot": [
+        "48",
+        "60",
+        "30",
+        "36"
+      ],
+      "e": "Double each term: 24 × 2 = 48.",
+      "et": "Doblehin ang bawat termino: 24 × 2 = 48.",
+      "id": 66
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 1, 4, 9, 16, ___",
+      "o": [
+        "24",
+        "20",
+        "25",
+        "36"
+      ],
+      "a": 2,
+      "tl": "Ano ang susunod? 1, 4, 9, 16, ___",
+      "ot": [
+        "24",
+        "20",
+        "25",
+        "36"
+      ],
+      "e": "Squares: 1², 2², 3², 4², 5² = 25.",
+      "et": "Mga square: 1², 2², 3², 4², 5² = 25.",
+      "id": 67
+    },
+    {
+      "c": "l",
+      "q": "Which number does not belong? 4, 9, 16, 20",
+      "o": [
+        "16",
+        "20",
+        "4",
+        "9"
+      ],
+      "a": 1,
+      "tl": "Aling numero ang hindi kabilang? 4, 9, 16, 20",
+      "ot": [
+        "16",
+        "20",
+        "4",
+        "9"
+      ],
+      "e": "4, 9 and 16 are perfect squares; 20 is not.",
+      "et": "Perfect square ang 4, 9 at 16; hindi ang 20.",
+      "id": 68
+    },
+    {
+      "c": "l",
+      "q": "If A=1, B=2, C=3, D=4, what is C + D?",
+      "o": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "a": 1,
+      "tl": "Kung A=1, B=2, C=3, D=4, ano ang C + D?",
+      "ot": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "e": "3 + 4 = 7.",
+      "et": "3 + 4 = 7.",
+      "id": 69
+    },
+    {
+      "c": "l",
+      "q": "Monday, Wednesday, Friday, ___",
+      "o": [
+        "Tuesday",
+        "Saturday",
+        "Thursday",
+        "Sunday"
+      ],
+      "a": 3,
+      "tl": "Lunes, Miyerkules, Biyernes, ___",
+      "ot": [
+        "Martes",
+        "Sabado",
+        "Huwebes",
+        "Linggo"
+      ],
+      "e": "Advance two days each time.",
+      "et": "Magdagdag ng dalawang araw sa bawat hakbang.",
+      "id": 70
+    },
+    {
+      "c": "f",
+      "q": "Synonym of masipag",
+      "tl": "Kasingkahulugan ng masipag",
+      "o": [
+        "marupok",
+        "tamad",
+        "maingay",
+        "matiyaga"
+      ],
+      "ot": [
+        "marupok",
+        "tamad",
+        "maingay",
+        "matiyaga"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Ang masipag ay matiyaga sa paggawa.",
+      "et": "Ang masipag ay matiyaga sa paggawa.",
+      "id": 71
+    },
+    {
+      "c": "f",
+      "q": "Antonym of matapang",
+      "tl": "Kasalungat ng matapang",
+      "o": [
+        "matalino",
+        "mabilis",
+        "duwag",
+        "malakas"
+      ],
+      "ot": [
+        "matalino",
+        "mabilis",
+        "duwag",
+        "malakas"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Ang duwag ay kabaligtaran ng matapang.",
+      "et": "Ang duwag ay kabaligtaran ng matapang.",
+      "id": 72
+    },
+    {
+      "c": "f",
+      "q": "Synonym of maligaya",
+      "tl": "Kasingkahulugan ng maligaya",
+      "o": [
+        "malungkot",
+        "pagod",
+        "galit",
+        "masaya"
+      ],
+      "ot": [
+        "malungkot",
+        "pagod",
+        "galit",
+        "masaya"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Parehong tumutukoy sa saya.",
+      "et": "Parehong tumutukoy sa saya.",
+      "id": 73
+    },
+    {
+      "c": "f",
+      "q": "Antonym of payapa",
+      "tl": "Kasalungat ng payapa",
+      "o": [
+        "tahimik",
+        "mahinahon",
+        "magulo",
+        "maaliwalas"
+      ],
+      "ot": [
+        "tahimik",
+        "mahinahon",
+        "magulo",
+        "maaliwalas"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Ang magulo ay kabaligtaran ng payapa.",
+      "et": "Ang magulo ay kabaligtaran ng payapa.",
+      "id": 74
+    },
+    {
+      "c": "f",
+      "q": "Which is a noun?",
+      "tl": "Alin ang pangngalan?",
+      "o": [
+        "tumakbo",
+        "mabilis",
+        "maganda",
+        "paaralan"
+      ],
+      "ot": [
+        "tumakbo",
+        "mabilis",
+        "maganda",
+        "paaralan"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Ang paaralan ay ngalan ng lugar.",
+      "et": "Ang paaralan ay ngalan ng lugar.",
+      "id": 75
+    },
+    {
+      "c": "f",
+      "q": "Which is a verb?",
+      "tl": "Alin ang pandiwa?",
+      "o": [
+        "eroplano",
+        "mataas",
+        "asul",
+        "lumipad"
+      ],
+      "ot": [
+        "eroplano",
+        "mataas",
+        "asul",
+        "lumipad"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Ang lumipad ay kilos.",
+      "et": "Ang lumipad ay kilos.",
+      "id": 76
+    },
+    {
+      "c": "f",
+      "q": "Which is an adjective?",
+      "tl": "Alin ang pang-uri?",
+      "o": [
+        "lapis",
+        "sumulat",
+        "matatag",
+        "kami"
+      ],
+      "ot": [
+        "lapis",
+        "sumulat",
+        "matatag",
+        "kami"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Ang matatag ay naglalarawan.",
+      "et": "Ang matatag ay naglalarawan.",
+      "id": 77
+    },
+    {
+      "c": "f",
+      "q": "Which is a pronoun?",
+      "tl": "Alin ang panghalip?",
+      "o": [
+        "bata",
+        "malinis",
+        "sila",
+        "umalis"
+      ],
+      "ot": [
+        "bata",
+        "malinis",
+        "sila",
+        "umalis"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Ang sila ay pamalit sa pangngalan.",
+      "et": "Ang sila ay pamalit sa pangngalan.",
+      "id": 78
+    },
+    {
+      "c": "f",
+      "q": "Which is a conjunction?",
+      "tl": "Alin ang pangatnig?",
+      "o": [
+        "at",
+        "mabait",
+        "mesa",
+        "naglakad"
+      ],
+      "ot": [
+        "at",
+        "mabait",
+        "mesa",
+        "naglakad"
+      ],
+      "a": 0,
+      "e": "Filipino language rule: Ang at ay nag-uugnay ng salita o sugnay.",
+      "et": "Ang at ay nag-uugnay ng salita o sugnay.",
+      "id": 79
+    },
+    {
+      "c": "f",
+      "q": "Choose the correct word: Kumain ___ mangga.",
+      "tl": "Piliin ang wastong salita: Kumain ___ mangga.",
+      "o": [
+        "na",
+        "sa",
+        "ng",
+        "nang"
+      ],
+      "ot": [
+        "na",
+        "sa",
+        "ng",
+        "nang"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Ng ang pananda ng layon ng pandiwa rito.",
+      "et": "Ng ang pananda ng layon ng pandiwa rito.",
+      "id": 80
+    },
+    {
+      "c": "f",
+      "q": "Choose the correct word: Tumakbo siya ___ mabilis.",
+      "tl": "Piliin ang wastong salita: Tumakbo siya ___ mabilis.",
+      "o": [
+        "ni",
+        "ng",
+        "ang",
+        "nang"
+      ],
+      "ot": [
+        "ni",
+        "ng",
+        "ang",
+        "nang"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Nang ang gamit upang ilarawan kung paano tumakbo.",
+      "et": "Nang ang gamit upang ilarawan kung paano tumakbo.",
+      "id": 81
+    },
+    {
+      "c": "f",
+      "q": "What is the root word of pagsulat?",
+      "tl": "Ano ang salitang-ugat ng pagsulat?",
+      "o": [
+        "pagsu",
+        "ulat",
+        "pag",
+        "sulat"
+      ],
+      "ot": [
+        "pagsu",
+        "ulat",
+        "pag",
+        "sulat"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Sulat ang salitang-ugat.",
+      "et": "Sulat ang salitang-ugat.",
+      "id": 82
+    },
+    {
+      "c": "f",
+      "q": "What is the root word of kabutihan?",
+      "tl": "Ano ang salitang-ugat ng kabutihan?",
+      "o": [
+        "kabuti",
+        "ka",
+        "buti",
+        "han"
+      ],
+      "ot": [
+        "kabuti",
+        "ka",
+        "buti",
+        "han"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Buti ang salitang-ugat.",
+      "et": "Buti ang salitang-ugat.",
+      "id": 83
+    },
+    {
+      "c": "f",
+      "q": "What does bukas-palad mean?",
+      "tl": "Ano ang ibig sabihin ng bukas-palad?",
+      "o": [
+        "matakutin",
+        "maingay",
+        "madamot",
+        "mapagbigay"
+      ],
+      "ot": [
+        "matakutin",
+        "maingay",
+        "madamot",
+        "mapagbigay"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Ang bukas-palad ay mapagbigay.",
+      "et": "Ang bukas-palad ay mapagbigay.",
+      "id": 84
+    },
+    {
+      "c": "f",
+      "q": "What does balat-sibuyas mean?",
+      "tl": "Ano ang ibig sabihin ng balat-sibuyas?",
+      "o": [
+        "madaling masaktan ang damdamin",
+        "matapang",
+        "masayahin",
+        "matipid"
+      ],
+      "ot": [
+        "madaling masaktan ang damdamin",
+        "matapang",
+        "masayahin",
+        "matipid"
+      ],
+      "a": 0,
+      "e": "Filipino language rule: Tumutukoy ito sa taong sensitibo ang damdamin.",
+      "et": "Tumutukoy ito sa taong sensitibo ang damdamin.",
+      "id": 85
+    },
+    {
+      "c": "f",
+      "q": "Which sentence is interrogative?",
+      "tl": "Alin ang pangungusap na patanong?",
+      "o": [
+        "Ang ganda!",
+        "Saan ka pupunta?",
+        "Isara ang pinto.",
+        "Magandang araw."
+      ],
+      "ot": [
+        "Ang ganda!",
+        "Saan ka pupunta?",
+        "Isara ang pinto.",
+        "Magandang araw."
+      ],
+      "a": 1,
+      "e": "Filipino language rule: Ang patanong ay humihingi ng sagot.",
+      "et": "Ang patanong ay humihingi ng sagot.",
+      "id": 86
+    },
+    {
+      "c": "f",
+      "q": "Which sentence is imperative?",
+      "tl": "Alin ang pangungusap na pautos?",
+      "o": [
+        "Umuulan ngayon.",
+        "Napakaganda!",
+        "Bakit ka umalis?",
+        "Buksan ang bintana."
+      ],
+      "ot": [
+        "Umuulan ngayon.",
+        "Napakaganda!",
+        "Bakit ka umalis?",
+        "Buksan ang bintana."
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Nagbibigay ng utos ang pangungusap.",
+      "et": "Nagbibigay ng utos ang pangungusap.",
+      "id": 87
+    },
+    {
+      "c": "f",
+      "q": "Synonym of marikit",
+      "tl": "Ano ang kasingkahulugan ng marikit?",
+      "o": [
+        "marumi",
+        "mabagal",
+        "maganda",
+        "matigas"
+      ],
+      "ot": [
+        "marumi",
+        "mabagal",
+        "maganda",
+        "matigas"
+      ],
+      "a": 2,
+      "e": "Filipino language rule: Ang marikit ay maganda.",
+      "et": "Ang marikit ay maganda.",
+      "id": 88
+    },
+    {
+      "c": "f",
+      "q": "Antonym of mataas",
+      "tl": "Ano ang kasalungat ng mataas?",
+      "o": [
+        "makapal",
+        "malaki",
+        "malayo",
+        "mababa"
+      ],
+      "ot": [
+        "makapal",
+        "malaki",
+        "malayo",
+        "mababa"
+      ],
+      "a": 3,
+      "e": "Filipino language rule: Ang mababa ang kabaligtaran ng mataas.",
+      "et": "Ang mababa ang kabaligtaran ng mataas.",
+      "id": 89
+    },
+    {
+      "c": "f",
+      "q": "Read: Nagdala si Lino ng payong dahil umuulan. Why did he bring an umbrella?",
+      "tl": "Basahin: Nagdala si Lino ng payong dahil umuulan. Bakit siya nagdala ng payong?",
+      "o": [
+        "Dahil umuulan",
+        "Dahil mainit",
+        "Dahil gabi na",
+        "Dahil nagutom siya"
+      ],
+      "ot": [
+        "Dahil umuulan",
+        "Dahil mainit",
+        "Dahil gabi na",
+        "Dahil nagutom siya"
+      ],
+      "a": 0,
+      "e": "Filipino language rule: Malinaw na nakasaad ang dahilan sa pangungusap.",
+      "et": "Malinaw na nakasaad ang dahilan sa pangungusap.",
+      "id": 90
+    },
+    {
+      "c": "a",
+      "q": "A bag costs ₱800 with a 25% discount. What is the sale price?",
+      "tl": "₱800 ang bag at may 25% diskuwento. Magkano ang sale price?",
+      "o": [
+        "600",
+        "200",
+        "775",
+        "650"
+      ],
+      "ot": [
+        "600",
+        "200",
+        "775",
+        "650"
+      ],
+      "a": 0,
+      "e": "800 − 800 × 0.25 = 600",
+      "et": "800 − 800 × 0.25 = 600",
+      "id": 91
+    },
+    {
+      "c": "a",
+      "q": "There are 48 trainees in 6 equal groups. How many per group?",
+      "tl": "May 48 trainees sa 6 na pantay na grupo. Ilan bawat grupo?",
+      "o": [
+        "8",
+        "12",
+        "9",
+        "6"
+      ],
+      "ot": [
+        "8",
+        "12",
+        "9",
+        "6"
+      ],
+      "a": 0,
+      "e": "48 ÷ 6 = 8",
+      "et": "48 ÷ 6 = 8",
+      "id": 92
+    },
+    {
+      "c": "a",
+      "q": "A vehicle travels 180 km in 3 hours. What is its average speed in km/h?",
+      "tl": "Bumiyahe ang sasakyan ng 180 km sa 3 oras. Ano ang average na bilis sa km/h?",
+      "o": [
+        "45",
+        "120",
+        "90",
+        "60"
+      ],
+      "ot": [
+        "45",
+        "120",
+        "90",
+        "60"
+      ],
+      "a": 3,
+      "e": "180 ÷ 3 = 60",
+      "et": "180 ÷ 3 = 60",
+      "id": 93
+    },
+    {
+      "c": "a",
+      "q": "A tank holds 120 liters. If 35 liters are used, how many remain?",
+      "tl": "May 120 litro sa tangke. Kung 35 litro ang nagamit, ilan ang natira?",
+      "o": [
+        "75",
+        "155",
+        "85",
+        "95"
+      ],
+      "ot": [
+        "75",
+        "155",
+        "85",
+        "95"
+      ],
+      "a": 2,
+      "e": "120 − 35 = 85",
+      "et": "120 − 35 = 85",
+      "id": 94
+    },
+    {
+      "c": "a",
+      "q": "A worker earns ₱450 per day for 6 days. Total earnings?",
+      "tl": "Kumikita ang manggagawa ng ₱450 kada araw sa 6 na araw. Magkano lahat?",
+      "o": [
+        "2600",
+        "2700",
+        "2250",
+        "3000"
+      ],
+      "ot": [
+        "2600",
+        "2700",
+        "2250",
+        "3000"
+      ],
+      "a": 1,
+      "e": "450 × 6 = 2700",
+      "et": "450 × 6 = 2700",
+      "id": 95
+    },
+    {
+      "c": "a",
+      "q": "A class has 30 students; 18 passed. What percent passed?",
+      "tl": "May 30 estudyante; 18 ang pumasa. Ilang porsiyento ang pumasa?",
+      "o": [
+        "40",
+        "70",
+        "60",
+        "50"
+      ],
+      "ot": [
+        "40",
+        "70",
+        "60",
+        "50"
+      ],
+      "a": 2,
+      "e": "18 ÷ 30 × 100 = 60%",
+      "et": "18 ÷ 30 × 100 = 60%",
+      "id": 96
+    },
+    {
+      "c": "a",
+      "q": "Divide ₱900 in the ratio 2:3. What is the larger share?",
+      "tl": "Hatiin ang ₱900 sa ratio na 2:3. Magkano ang mas malaking bahagi?",
+      "o": [
+        "600",
+        "450",
+        "360",
+        "540"
+      ],
+      "ot": [
+        "600",
+        "450",
+        "360",
+        "540"
+      ],
+      "a": 3,
+      "e": "900 ÷ 5 × 3 = 540",
+      "et": "900 ÷ 5 × 3 = 540",
+      "id": 97
+    },
+    {
+      "c": "a",
+      "q": "A 12-meter rope is cut into 0.75-meter pieces. How many pieces?",
+      "tl": "Hatiin ang 12 metrong lubid sa tig-0.75 metro. Ilang piraso?",
+      "o": [
+        "9",
+        "18",
+        "16",
+        "12"
+      ],
+      "ot": [
+        "9",
+        "18",
+        "16",
+        "12"
+      ],
+      "a": 2,
+      "e": "12 ÷ 0.75 = 16",
+      "et": "12 ÷ 0.75 = 16",
+      "id": 98
+    },
+    {
+      "c": "a",
+      "q": "If 4 notebooks cost ₱100, how much do 7 cost?",
+      "tl": "Kung ₱100 ang 4 notebook, magkano ang 7?",
+      "o": [
+        "200",
+        "150",
+        "175",
+        "180"
+      ],
+      "ot": [
+        "200",
+        "150",
+        "175",
+        "180"
+      ],
+      "a": 2,
+      "e": "100 ÷ 4 × 7 = 175",
+      "et": "100 ÷ 4 × 7 = 175",
+      "id": 99
+    },
+    {
+      "c": "a",
+      "q": "A 90-minute trip starts at 8:15 AM. What time does it end?",
+      "tl": "Nagsimula ang 90 minutong biyahe sa 8:15 AM. Anong oras matatapos?",
+      "o": [
+        "9:45 AM",
+        "9:15 AM",
+        "10:15 AM",
+        "9:30 AM"
+      ],
+      "ot": [
+        "9:45 AM",
+        "9:15 AM",
+        "10:15 AM",
+        "9:30 AM"
+      ],
+      "a": 0,
+      "e": "8:15 + 1:30 = 9:45 AM",
+      "et": "8:15 + 1:30 = 9:45 AM",
+      "id": 100
+    },
+    {
+      "c": "a",
+      "q": "A rectangle is 12 m long and 5 m wide. What is its area in square meters?",
+      "tl": "12 m ang haba at 5 m ang lapad ng parihaba. Ano ang area sa metro kuwadrado?",
+      "o": [
+        "17",
+        "60",
+        "120",
+        "34"
+      ],
+      "ot": [
+        "17",
+        "60",
+        "120",
+        "34"
+      ],
+      "a": 1,
+      "e": "12 × 5 = 60",
+      "et": "12 × 5 = 60",
+      "id": 101
+    },
+    {
+      "c": "a",
+      "q": "A price increases from ₱500 to ₱600. What is the percent increase?",
+      "tl": "Tumaas ang presyo mula ₱500 hanggang ₱600. Ilang porsiyento ang itinaas?",
+      "o": [
+        "20",
+        "16",
+        "25",
+        "10"
+      ],
+      "ot": [
+        "20",
+        "16",
+        "25",
+        "10"
+      ],
+      "a": 0,
+      "e": "(600 − 500) ÷ 500 × 100 = 20%",
+      "et": "(600 − 500) ÷ 500 × 100 = 20%",
+      "id": 102
+    },
+    {
+      "c": "a",
+      "q": "A family uses 18 liters of water each day. How many liters in a week?",
+      "tl": "Gumagamit ang pamilya ng 18 litro ng tubig bawat araw. Ilang litro sa isang linggo?",
+      "o": [
+        "126",
+        "108",
+        "112",
+        "144"
+      ],
+      "ot": [
+        "126",
+        "108",
+        "112",
+        "144"
+      ],
+      "a": 0,
+      "e": "18 × 7 = 126",
+      "et": "18 × 7 = 126",
+      "id": 103
+    },
+    {
+      "c": "a",
+      "q": "A student scores 36 out of 45. What is the percentage score?",
+      "tl": "36 sa 45 ang score ng estudyante. Ilang porsiyento ito?",
+      "o": [
+        "75",
+        "90",
+        "80",
+        "85"
+      ],
+      "ot": [
+        "75",
+        "90",
+        "80",
+        "85"
+      ],
+      "a": 2,
+      "e": "36 ÷ 45 × 100 = 80%",
+      "et": "36 ÷ 45 × 100 = 80%",
+      "id": 104
+    },
+    {
+      "c": "a",
+      "q": "Three identical boxes weigh 24 kg total. How much do 5 weigh?",
+      "tl": "24 kg ang 3 magkakaparehong kahon. Ilang kg ang 5?",
+      "o": [
+        "32",
+        "36",
+        "40",
+        "48"
+      ],
+      "ot": [
+        "32",
+        "36",
+        "40",
+        "48"
+      ],
+      "a": 2,
+      "e": "24 ÷ 3 × 5 = 40",
+      "et": "24 ÷ 3 × 5 = 40",
+      "id": 105
+    },
+    {
+      "c": "a",
+      "q": "Two-thirds of 90 recruits attended. How many attended?",
+      "tl": "Dumalo ang dalawang-katlo ng 90 recruits. Ilan ang dumalo?",
+      "o": [
+        "30",
+        "45",
+        "75",
+        "60"
+      ],
+      "ot": [
+        "30",
+        "45",
+        "75",
+        "60"
+      ],
+      "a": 3,
+      "e": "90 × 2 ÷ 3 = 60",
+      "et": "90 × 2 ÷ 3 = 60",
+      "id": 106
+    },
+    {
+      "c": "a",
+      "q": "A runner covers 2.5 km each day for 8 days. Total distance in km?",
+      "tl": "Tumatakbo ng 2.5 km bawat araw sa 8 araw. Ilang km lahat?",
+      "o": [
+        "16",
+        "20",
+        "18",
+        "25"
+      ],
+      "ot": [
+        "16",
+        "20",
+        "18",
+        "25"
+      ],
+      "a": 1,
+      "e": "2.5 × 8 = 20",
+      "et": "2.5 × 8 = 20",
+      "id": 107
+    },
+    {
+      "c": "a",
+      "q": "You have ₱1,000 and spend ₱375 and ₱245. How much remains?",
+      "tl": "May ₱1,000 ka at gumastos ng ₱375 at ₱245. Magkano ang natira?",
+      "o": [
+        "380",
+        "620",
+        "420",
+        "480"
+      ],
+      "ot": [
+        "380",
+        "620",
+        "420",
+        "480"
+      ],
+      "a": 0,
+      "e": "1000 − 375 − 245 = 380",
+      "et": "1000 − 375 − 245 = 380",
+      "id": 108
+    },
+    {
+      "c": "a",
+      "q": "Six workers finish a job in 8 hours. At equal individual rates, how long for 12 workers?",
+      "tl": "6 na manggagawa ang nakatapos sa 8 oras. Ilang oras kung 12 sila at pareho ang bilis ng bawat isa?",
+      "o": [
+        "6",
+        "4",
+        "16",
+        "12"
+      ],
+      "ot": [
+        "6",
+        "4",
+        "16",
+        "12"
+      ],
+      "a": 1,
+      "e": "6 × 8 ÷ 12 = 4",
+      "et": "6 × 8 ÷ 12 = 4",
+      "id": 109
+    },
+    {
+      "c": "a",
+      "q": "The average of 70, 80, 90 and 100 is what?",
+      "tl": "Ano ang average ng 70, 80, 90 at 100?",
+      "o": [
+        "95",
+        "80",
+        "90",
+        "85"
+      ],
+      "ot": [
+        "95",
+        "80",
+        "90",
+        "85"
+      ],
+      "a": 3,
+      "e": "(70 + 80 + 90 + 100) ÷ 4 = 85",
+      "et": "(70 + 80 + 90 + 100) ÷ 4 = 85",
+      "id": 110
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 5, 10, 15, 20, ___",
+      "tl": "Ano ang susunod? 5, 10, 15, 20, ___",
+      "o": [
+        "35",
+        "27",
+        "25",
+        "30"
+      ],
+      "ot": [
+        "35",
+        "27",
+        "25",
+        "30"
+      ],
+      "a": 2,
+      "e": "Add 5.",
+      "et": "Magdagdag ng 5.",
+      "id": 111
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 30, 26, 22, 18, ___",
+      "tl": "Ano ang susunod? 30, 26, 22, 18, ___",
+      "o": [
+        "19",
+        "16",
+        "14",
+        "24"
+      ],
+      "ot": [
+        "19",
+        "16",
+        "14",
+        "24"
+      ],
+      "a": 2,
+      "e": "Subtract 4.",
+      "et": "Magbawas ng 4.",
+      "id": 112
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 2, 4, 8, 16, ___",
+      "tl": "Ano ang susunod? 2, 4, 8, 16, ___",
+      "o": [
+        "42",
+        "34",
+        "37",
+        "32"
+      ],
+      "ot": [
+        "42",
+        "34",
+        "37",
+        "32"
+      ],
+      "a": 3,
+      "e": "Multiply by 2.",
+      "et": "I-multiply sa 2.",
+      "id": 113
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 81, 27, 9, 3, ___",
+      "tl": "Ano ang susunod? 81, 27, 9, 3, ___",
+      "o": [
+        "11",
+        "1",
+        "6",
+        "3"
+      ],
+      "ot": [
+        "11",
+        "1",
+        "6",
+        "3"
+      ],
+      "a": 1,
+      "e": "Divide by 3.",
+      "et": "Hatiin sa 3.",
+      "id": 114
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 1, 3, 6, 10, 15, ___",
+      "tl": "Ano ang susunod? 1, 3, 6, 10, 15, ___",
+      "o": [
+        "23",
+        "21",
+        "31",
+        "26"
+      ],
+      "ot": [
+        "23",
+        "21",
+        "31",
+        "26"
+      ],
+      "a": 1,
+      "e": "Add 2, 3, 4, 5, then 6.",
+      "et": "Idagdag ang 2, 3, 4, 5, at 6.",
+      "id": 115
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 2, 5, 10, 17, 26, ___",
+      "tl": "Ano ang susunod? 2, 5, 10, 17, 26, ___",
+      "o": [
+        "42",
+        "37",
+        "47",
+        "39"
+      ],
+      "ot": [
+        "42",
+        "37",
+        "47",
+        "39"
+      ],
+      "a": 1,
+      "e": "Add 3, 5, 7, 9, then 11.",
+      "et": "Idagdag ang 3, 5, 7, 9, at 11.",
+      "id": 116
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 1, 1, 2, 3, 5, 8, ___",
+      "tl": "Ano ang susunod? 1, 1, 2, 3, 5, 8, ___",
+      "o": [
+        "23",
+        "15",
+        "18",
+        "13"
+      ],
+      "ot": [
+        "23",
+        "15",
+        "18",
+        "13"
+      ],
+      "a": 3,
+      "e": "Add the previous two terms.",
+      "et": "Pagsamahin ang dalawang naunang termino.",
+      "id": 117
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 4, 9, 16, 25, ___",
+      "tl": "Ano ang susunod? 4, 9, 16, 25, ___",
+      "o": [
+        "38",
+        "41",
+        "36",
+        "46"
+      ],
+      "ot": [
+        "38",
+        "41",
+        "36",
+        "46"
+      ],
+      "a": 2,
+      "e": "Squares of 2, 3, 4, 5, 6.",
+      "et": "Mga square ng 2, 3, 4, 5, 6.",
+      "id": 118
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 1, 8, 27, 64, ___",
+      "tl": "Ano ang susunod? 1, 8, 27, 64, ___",
+      "o": [
+        "135",
+        "125",
+        "127",
+        "130"
+      ],
+      "ot": [
+        "135",
+        "125",
+        "127",
+        "130"
+      ],
+      "a": 1,
+      "e": "Cubes of 1, 2, 3, 4, 5.",
+      "et": "Mga cube ng 1, 2, 3, 4, 5.",
+      "id": 119
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 100, 90, 80, 70, ___",
+      "tl": "Ano ang susunod? 100, 90, 80, 70, ___",
+      "o": [
+        "62",
+        "65",
+        "70",
+        "60"
+      ],
+      "ot": [
+        "62",
+        "65",
+        "70",
+        "60"
+      ],
+      "a": 3,
+      "e": "Subtract 10.",
+      "et": "Magbawas ng 10.",
+      "id": 120
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 3, 7, 11, 15, ___",
+      "tl": "Ano ang susunod? 3, 7, 11, 15, ___",
+      "o": [
+        "29",
+        "21",
+        "24",
+        "19"
+      ],
+      "ot": [
+        "29",
+        "21",
+        "24",
+        "19"
+      ],
+      "a": 3,
+      "e": "Add 4.",
+      "et": "Magdagdag ng 4.",
+      "id": 121
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 1, 4, 2, 5, 3, 6, ___",
+      "tl": "Ano ang susunod? 1, 4, 2, 5, 3, 6, ___",
+      "o": [
+        "6",
+        "14",
+        "9",
+        "4"
+      ],
+      "ot": [
+        "6",
+        "14",
+        "9",
+        "4"
+      ],
+      "a": 3,
+      "e": "Interleave 1,2,3,4 and 4,5,6.",
+      "et": "Salitan ang 1,2,3,4 at 4,5,6.",
+      "id": 122
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 10, 20, 15, 25, 20, 30, ___",
+      "tl": "Ano ang susunod? 10, 20, 15, 25, 20, 30, ___",
+      "o": [
+        "25",
+        "35",
+        "30",
+        "27"
+      ],
+      "ot": [
+        "25",
+        "35",
+        "30",
+        "27"
+      ],
+      "a": 0,
+      "e": "Alternate +10 and −5.",
+      "et": "Salitan ang +10 at −5.",
+      "id": 123
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 2, 3, 5, 7, 11, ___",
+      "tl": "Ano ang susunod? 2, 3, 5, 7, 11, ___",
+      "o": [
+        "13",
+        "18",
+        "23",
+        "15"
+      ],
+      "ot": [
+        "13",
+        "18",
+        "23",
+        "15"
+      ],
+      "a": 0,
+      "e": "Consecutive prime numbers.",
+      "et": "Magkakasunod na prime numbers.",
+      "id": 124
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 7, 14, 28, 56, ___",
+      "tl": "Ano ang susunod? 7, 14, 28, 56, ___",
+      "o": [
+        "122",
+        "112",
+        "117",
+        "114"
+      ],
+      "ot": [
+        "122",
+        "112",
+        "117",
+        "114"
+      ],
+      "a": 1,
+      "e": "Double each term.",
+      "et": "Doblehin ang bawat termino.",
+      "id": 125
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 64, 32, 16, 8, ___",
+      "tl": "Ano ang susunod? 64, 32, 16, 8, ___",
+      "o": [
+        "4",
+        "14",
+        "6",
+        "9"
+      ],
+      "ot": [
+        "4",
+        "14",
+        "6",
+        "9"
+      ],
+      "a": 0,
+      "e": "Divide by 2.",
+      "et": "Hatiin sa 2.",
+      "id": 126
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 5, 8, 14, 23, 35, ___",
+      "tl": "Ano ang susunod? 5, 8, 14, 23, 35, ___",
+      "o": [
+        "50",
+        "52",
+        "55",
+        "60"
+      ],
+      "ot": [
+        "50",
+        "52",
+        "55",
+        "60"
+      ],
+      "a": 0,
+      "e": "Add 3, 6, 9, 12, then 15.",
+      "et": "Idagdag ang 3, 6, 9, 12, at 15.",
+      "id": 127
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 2, 6, 12, 20, 30, ___",
+      "tl": "Ano ang susunod? 2, 6, 12, 20, 30, ___",
+      "o": [
+        "44",
+        "47",
+        "52",
+        "42"
+      ],
+      "ot": [
+        "44",
+        "47",
+        "52",
+        "42"
+      ],
+      "a": 3,
+      "e": "Products n × (n+1); next 6 × 7.",
+      "et": "Mga produkto n × (n+1); susunod 6 × 7.",
+      "id": 128
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 50, 45, 39, 32, 24, ___",
+      "tl": "Ano ang susunod? 50, 45, 39, 32, 24, ___",
+      "o": [
+        "20",
+        "25",
+        "17",
+        "15"
+      ],
+      "ot": [
+        "20",
+        "25",
+        "17",
+        "15"
+      ],
+      "a": 3,
+      "e": "Subtract 5, 6, 7, 8, then 9.",
+      "et": "Ibawas ang 5, 6, 7, 8, at 9.",
+      "id": 129
+    },
+    {
+      "c": "s",
+      "q": "What comes next? 3, 6, 7, 14, 15, 30, ___",
+      "tl": "Ano ang susunod? 3, 6, 7, 14, 15, 30, ___",
+      "o": [
+        "41",
+        "31",
+        "36",
+        "33"
+      ],
+      "ot": [
+        "41",
+        "31",
+        "36",
+        "33"
+      ],
+      "a": 1,
+      "e": "Alternate ×2 and +1.",
+      "et": "Salitan ang ×2 at +1.",
+      "id": 130
+    },
+    {
+      "c": "l",
+      "q": "All pilots are trained. Mia is a pilot. What follows?",
+      "tl": "Lahat ng piloto ay sinanay. Piloto si Mia. Ano ang konklusyon?",
+      "o": [
+        "Mia is not trained",
+        "Mia is a doctor",
+        "No pilots are trained",
+        "Mia is trained"
+      ],
+      "ot": [
+        "Hindi sinanay si Mia",
+        "Doktor si Mia",
+        "Walang sinanay na piloto",
+        "Sinanay si Mia"
+      ],
+      "a": 3,
+      "e": "The universal statement applies to Mia.",
+      "et": "Ang tuntunin para sa lahat ng piloto ay naaangkop kay Mia.",
+      "id": 131
+    },
+    {
+      "c": "l",
+      "q": "No triangles have four sides. Shape X is a triangle. What follows?",
+      "tl": "Walang tatsulok na may apat na gilid. Tatsulok ang hugis X. Ano ang konklusyon?",
+      "o": [
+        "X is a circle",
+        "X is a square",
+        "X does not have four sides",
+        "X has four sides"
+      ],
+      "ot": [
+        "Bilog ang X",
+        "Parisukat ang X",
+        "Walang apat na gilid ang X",
+        "May apat na gilid ang X"
+      ],
+      "a": 2,
+      "e": "The premise rules out four sides.",
+      "et": "Hindi maaaring apat ang gilid ayon sa premise.",
+      "id": 132
+    },
+    {
+      "c": "l",
+      "q": "A is taller than B; B is taller than C. Who is shortest?",
+      "tl": "Mas matangkad si A kaysa B; mas matangkad si B kaysa C. Sino ang pinakamaikli?",
+      "o": [
+        "B",
+        "Cannot tell",
+        "C",
+        "A"
+      ],
+      "ot": [
+        "B",
+        "Hindi matukoy",
+        "C",
+        "A"
+      ],
+      "a": 2,
+      "e": "A > B > C.",
+      "et": "A > B > C.",
+      "id": 133
+    },
+    {
+      "c": "l",
+      "q": "If you face north and turn right, which direction do you face?",
+      "tl": "Kung nakaharap sa hilaga at lumiko pakanan, saan ka nakaharap?",
+      "o": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "ot": [
+        "Silangan",
+        "Kanluran",
+        "Hilaga",
+        "Timog"
+      ],
+      "a": 0,
+      "e": "A right turn from north points east.",
+      "et": "Pakanan mula hilaga ay silangan.",
+      "id": 134
+    },
+    {
+      "c": "l",
+      "q": "Which item does not belong?",
+      "tl": "Alin ang naiiba?",
+      "o": [
+        "Banana",
+        "Carrot",
+        "Mango",
+        "Apple"
+      ],
+      "ot": [
+        "Saging",
+        "Karot",
+        "Mangga",
+        "Mansanas"
+      ],
+      "a": 1,
+      "e": "Carrot is a vegetable; the rest are fruits.",
+      "et": "Gulay ang karot; prutas ang iba.",
+      "id": 135
+    },
+    {
+      "c": "l",
+      "q": "If CAT becomes DBU by shifting each letter forward once, what does DOG become?",
+      "tl": "Kung CAT ay DBU sa pag-usad ng bawat letra nang isa, ano ang DOG?",
+      "o": [
+        "EOG",
+        "CNG",
+        "EPH",
+        "FPI"
+      ],
+      "ot": [
+        "EOG",
+        "CNG",
+        "EPH",
+        "FPI"
+      ],
+      "a": 2,
+      "e": "D→E, O→P, G→H.",
+      "et": "D→E, O→P, G→H.",
+      "id": 136
+    },
+    {
+      "c": "l",
+      "q": "Some students are athletes. Can we conclude that all students are athletes?",
+      "tl": "May ilang estudyanteng atleta. Masasabing lahat ba ay atleta?",
+      "o": [
+        "Yes, always",
+        "No student is an athlete",
+        "No, not necessarily",
+        "All athletes are teachers"
+      ],
+      "ot": [
+        "Oo, palagi",
+        "Walang estudyanteng atleta",
+        "Hindi, hindi tiyak",
+        "Lahat ng atleta ay guro"
+      ],
+      "a": 2,
+      "e": "Some does not imply all.",
+      "et": "Ang ilan ay hindi nangangahulugang lahat.",
+      "id": 137
+    },
+    {
+      "c": "l",
+      "q": "P comes before Q; R comes after Q. What is the order?",
+      "tl": "Nauuna ang P sa Q; kasunod ng Q ang R. Ano ang pagkakasunod?",
+      "o": [
+        "Q, P, R",
+        "R, P, Q",
+        "Q, R, P",
+        "P, Q, R"
+      ],
+      "ot": [
+        "Q, P, R",
+        "R, P, Q",
+        "Q, R, P",
+        "P, Q, R"
+      ],
+      "a": 3,
+      "e": "P precedes Q and Q precedes R.",
+      "et": "P bago Q at Q bago R.",
+      "id": 138
+    },
+    {
+      "c": "l",
+      "q": "If the rule is that a red light requires stopping, and the light is red, what must you do?",
+      "tl": "Kung ang tuntunin ay huminto kapag pula ang ilaw, at pula ito, ano ang dapat gawin?",
+      "o": [
+        "Stop",
+        "Ignore the light",
+        "Accelerate",
+        "Turn left"
+      ],
+      "ot": [
+        "Huminto",
+        "Huwag pansinin ang ilaw",
+        "Bumilis",
+        "Lumiko pakaliwa"
+      ],
+      "a": 0,
+      "e": "The condition is satisfied.",
+      "et": "Natugunan ang kondisyon ng tuntunin.",
+      "id": 139
+    },
+    {
+      "c": "l",
+      "q": "What letter follows B, D, G, K?",
+      "tl": "Anong letra ang kasunod ng B, D, G, K?",
+      "o": [
+        "O",
+        "P",
+        "N",
+        "Q"
+      ],
+      "ot": [
+        "O",
+        "P",
+        "N",
+        "Q"
+      ],
+      "a": 1,
+      "e": "Alphabet jumps +2, +3, +4, then +5.",
+      "et": "Pag-usad ng letra +2, +3, +4, at +5.",
+      "id": 140
+    },
+    {
+      "id": 141,
+      "c": "v",
+      "q": "The room was dim, so Ana increased the lamp's brightness. What does “dim” mean?",
+      "tl": "Ano ang ibig sabihin ng “dim” sa English sentence?",
+      "o": [
+        "Fully occupied",
+        "Poorly lit",
+        "Very noisy",
+        "Well ventilated"
+      ],
+      "ot": [
+        "Puno ng tao",
+        "Mahina ang ilaw",
+        "Maingay",
+        "Mahangin"
+      ],
+      "a": 1,
+      "e": "Increasing the brightness is a clue that the room had little light.",
+      "et": "Ang pagdagdag ng liwanag ang clue na mahina ang ilaw."
+    },
+    {
+      "id": 142,
+      "c": "v",
+      "q": "What does “prearrange” mean?",
+      "tl": "Ano ang ibig sabihin ng “prearrange”?",
+      "o": [
+        "Arrange in advance",
+        "Arrange again",
+        "Arrange badly",
+        "Cancel a plan"
+      ],
+      "ot": [
+        "Ayusin nang mas maaga",
+        "Ayusin uli",
+        "Ayusin nang mali",
+        "Kanselahin ang plano"
+      ],
+      "a": 0,
+      "e": "Pre- means before or in advance.",
+      "et": "Ang pre- ay nangangahulugang bago o mas maaga."
+    },
+    {
+      "id": 143,
+      "c": "v",
+      "q": "What does the suffix in “careless” mean?",
+      "tl": "Ano ang ibig sabihin ng suffix sa “careless”?",
+      "o": [
+        "Without",
+        "Able to",
+        "Full of",
+        "Before"
+      ],
+      "ot": [
+        "Walang",
+        "Kayang gawin",
+        "Punô ng",
+        "Bago"
+      ],
+      "a": 0,
+      "e": "The suffix -less means without, as in without care.",
+      "et": "Ang -less ay “walang,” kaya careless ay kulang sa pag-iingat."
+    },
+    {
+      "id": 144,
+      "c": "v",
+      "q": "Choose the pair that matches needle : sew.",
+      "tl": "Aling pares ang kapareho ng relasyon ng needle : sew?",
+      "o": [
+        "Shoes : walk",
+        "Scissors : cut",
+        "Paper : fold",
+        "Door : close"
+      ],
+      "ot": [
+        "Sapatos : maglakad",
+        "Gunting : gupitin",
+        "Papel : tupiin",
+        "Pinto : isara"
+      ],
+      "a": 1,
+      "e": "A needle is a tool used to sew. Scissors are a tool used to cut.",
+      "et": "Ang karayom ay kasangkapan sa pananahi. Ang gunting ay kasangkapan sa paggupit."
+    },
+    {
+      "id": 145,
+      "c": "v",
+      "q": "Cub is to bear as calf is to what?",
+      "tl": "Ang cub ay batang bear. Aling hayop ang may batang calf?",
+      "o": [
+        "Goat",
+        "Dog",
+        "Cat",
+        "Cow"
+      ],
+      "ot": [
+        "Kambing",
+        "Aso",
+        "Pusa",
+        "Baka"
+      ],
+      "a": 3,
+      "e": "A young cow is called a calf.",
+      "et": "Calf ang tawag sa batang baka."
+    },
+    {
+      "id": 146,
+      "c": "v",
+      "q": "Choose the correct verb: The box of folders ___ on the table.",
+      "tl": "Piliin ang tamang English verb para sa pangungusap.",
+      "o": [
+        "have been",
+        "were",
+        "is",
+        "are"
+      ],
+      "ot": [
+        "have been",
+        "were",
+        "is",
+        "are"
+      ],
+      "a": 2,
+      "e": "Box is the singular subject. “Of folders” describes the box.",
+      "et": "Singular ang box. Inilalarawan lamang ito ng “of folders.”"
+    },
+    {
+      "id": 147,
+      "c": "v",
+      "q": "Which phrase uses parallel structure?",
+      "tl": "Aling English phrase ang magkakapareho ang anyo ng verbs?",
+      "o": [
+        "to sort, labeling, and to file",
+        "sorting, labeling, and filing",
+        "sorting, to label, and filing",
+        "sort, labeling, and to file"
+      ],
+      "ot": [
+        "to sort, labeling, and to file",
+        "sorting, labeling, and filing",
+        "sorting, to label, and filing",
+        "sort, labeling, and to file"
+      ],
+      "a": 1,
+      "e": "All three actions use the same -ing form.",
+      "et": "Pare-parehong nagtatapos sa -ing ang tatlong kilos."
+    },
+    {
+      "id": 148,
+      "c": "v",
+      "q": "Which version states clearly that Lia checked the list?",
+      "tl": "Aling sentence ang malinaw na nagsasabing si Lia ang nag-check ng listahan?",
+      "o": [
+        "Lia handed Kai the list before he checked it.",
+        "Lia checked the list before handing it to Kai.",
+        "After we checked the list, Lia spoke.",
+        "After checking the list, it was given to Kai."
+      ],
+      "ot": [
+        "Lia handed Kai the list before he checked it.",
+        "Lia checked the list before handing it to Kai.",
+        "After we checked the list, Lia spoke.",
+        "After checking the list, it was given to Kai."
+      ],
+      "a": 1,
+      "e": "The sentence directly gives Lia both actions.",
+      "et": "Direktang tinutukoy si Lia bilang gumawa ng dalawang kilos."
+    },
+    {
+      "id": 149,
+      "c": "v",
+      "q": "A library started opening an hour earlier. After one month, more students were visiting before class. What is the main idea?",
+      "tl": "Nagbukas nang isang oras na mas maaga ang library. Pagkalipas ng isang buwan, dumami ang bumibisitang estudyante bago magklase. Ano ang main idea?",
+      "o": [
+        "Earlier opening coincided with more visits before class.",
+        "The library bought new books.",
+        "The library shortened its hours.",
+        "Students stopped visiting after class."
+      ],
+      "ot": [
+        "Dumami ang bisita bago magklase kasabay ng mas maagang pagbubukas.",
+        "Bumili ng bagong libro ang library.",
+        "Pinaikli ang oras ng library.",
+        "Huminto ang pagbisita pagkatapos ng klase."
+      ],
+      "a": 0,
+      "e": "The first option combines the change in schedule with the reported change in visits.",
+      "et": "Pinagsama ng sagot ang pagbabago ng oras at ang naitalang pagdami ng bisita."
+    },
+    {
+      "id": 150,
+      "c": "v",
+      "q": "The office can process original forms today. Staff asked Mina to return with the original tomorrow. What is the best inference?",
+      "tl": "Tumatanggap ang opisina ng original forms ngayong araw. Pinabalik si Mina bukas dala ang original. Ano ang pinakaangkop na inference?",
+      "o": [
+        "Mina works at the office.",
+        "The office is closed today.",
+        "The form was already processed.",
+        "Mina likely did not bring the original."
+      ],
+      "ot": [
+        "Empleyado si Mina roon.",
+        "Sarado ngayon ang opisina.",
+        "Na-process na ang form.",
+        "Malamang walang dalang original si Mina."
+      ],
+      "a": 3,
+      "e": "The request to return with the original suggests it was missing.",
+      "et": "Ang utos na dalhin ang original ay palatandaang wala ito."
+    },
+    {
+      "id": 151,
+      "c": "l",
+      "q": "All completed forms are signed. Form X is unsigned. What follows?",
+      "tl": "Lahat ng kumpletong form ay may pirma. Walang pirma ang Form X. Ano ang tiyak?",
+      "o": [
+        "X is signed.",
+        "X is not complete.",
+        "Every signed form is complete.",
+        "X is complete."
+      ],
+      "ot": [
+        "May pirma ang X.",
+        "Hindi kumpleto ang X.",
+        "Kumpleto ang lahat ng may pirma.",
+        "Kumpleto ang X."
+      ],
+      "a": 1,
+      "e": "A completed form must be signed, so an unsigned form cannot be complete.",
+      "et": "Kailangang may pirma ang kumpletong form, kaya hindi kumpleto ang X."
+    },
+    {
+      "id": 152,
+      "c": "l",
+      "q": "Lia must be ahead of Olan, and Olan must be ahead of Pia. Which position must Pia occupy in a line of three?",
+      "tl": "Nauuna si Lia kay Olan, at nauuna si Olan kay Pia. Pang-ilan si Pia sa pila ng tatlo?",
+      "o": [
+        "Third",
+        "First",
+        "Any position",
+        "Second"
+      ],
+      "ot": [
+        "Ikatlo",
+        "Una",
+        "Kahit saan",
+        "Ikalawa"
+      ],
+      "a": 0,
+      "e": "The only order is Lia, Olan, Pia.",
+      "et": "Iisa ang posibleng ayos, Lia, Olan, Pia."
+    },
+    {
+      "id": 153,
+      "c": "l",
+      "q": "Some volunteers are drivers. All drivers attended orientation. What must be true?",
+      "tl": "May ilang volunteer na driver. Lahat ng driver ay dumalo sa orientation. Ano ang tiyak?",
+      "o": [
+        "All attendees were drivers.",
+        "No volunteers attended orientation.",
+        "All volunteers attended orientation.",
+        "Some volunteers attended orientation."
+      ],
+      "ot": [
+        "Lahat ng dumalo ay driver.",
+        "Walang volunteer na dumalo.",
+        "Lahat ng volunteer ay dumalo.",
+        "May ilang volunteer na dumalo."
+      ],
+      "a": 3,
+      "e": "The volunteers who are drivers belong to the group that attended.",
+      "et": "Kasama sa dumalo ang mga volunteer na driver."
+    },
+    {
+      "id": 154,
+      "c": "l",
+      "q": "A is immediately before B. D is last. Which order is possible?",
+      "tl": "Magkasunod sina A at B, at nauna si A. Huli si D. Alin ang posibleng ayos?",
+      "o": [
+        "A, C, B, D",
+        "B, A, C, D",
+        "A, B, D, C",
+        "C, A, B, D"
+      ],
+      "ot": [
+        "A, C, B, D",
+        "B, A, C, D",
+        "A, B, D, C",
+        "C, A, B, D"
+      ],
+      "a": 3,
+      "e": "Only C, A, B, D keeps A and B adjacent in order and D last.",
+      "et": "Sa C, A, B, D lamang magkasunod nang tama sina A at B at nasa huli si D."
+    },
+    {
+      "id": 155,
+      "c": "g",
+      "q": "Which movement in Europe is associated with renewed interest in classical Greek and Roman learning?",
+      "tl": "Anong kilusan sa Europa ang nauugnay sa muling interes sa sinaunang Greek at Roman learning?",
+      "o": [
+        "Cold War",
+        "Renaissance",
+        "Space Age",
+        "Industrial Revolution"
+      ],
+      "ot": [
+        "Cold War",
+        "Renaissance",
+        "Space Age",
+        "Industrial Revolution"
+      ],
+      "a": 1,
+      "e": "Renaissance scholars and artists drew on classical texts and ideas.",
+      "et": "Humango sa sinaunang teksto at ideya ang mga scholar at artist noong Renaissance."
+    },
+    {
+      "id": 156,
+      "c": "g",
+      "q": "Which change is most closely linked with the Industrial Revolution?",
+      "tl": "Anong pagbabago ang pinakaugnay sa Industrial Revolution?",
+      "o": [
+        "End of commercial trade",
+        "Spread of hunter-gatherer societies",
+        "Decline of machine use",
+        "Expansion of mechanized factory production"
+      ],
+      "ot": [
+        "Pagtigil ng kalakalan",
+        "Pagdami ng hunter-gatherer societies",
+        "Pagbaba ng paggamit ng makina",
+        "Paglawak ng paggawa sa pabrika gamit ang makina"
+      ],
+      "a": 3,
+      "e": "Mechanization and the factory system expanded industrial production.",
+      "et": "Pinalawak ng makina at ng factory system ang produksyon."
+    },
+    {
+      "id": 157,
+      "c": "cl",
+      "q": "File these names by surname: Mara Velasco, Jun Abad, Ella de Vera. Which goes first if “de Vera” is filed under D?",
+      "tl": "Iayos ayon sa apelyido. Sino ang mauuna kung sa D isasama ang “de Vera”?",
+      "o": [
+        "Jun Abad",
+        "Ella de Vera",
+        "Ella and Mara tie",
+        "Mara Velasco"
+      ],
+      "ot": [
+        "Jun Abad",
+        "Ella de Vera",
+        "Tabla sina Ella at Mara",
+        "Mara Velasco"
+      ],
+      "a": 0,
+      "e": "A comes before D and V.",
+      "et": "Nauuna ang A sa D at V."
+    },
+    {
+      "id": 158,
+      "c": "cl",
+      "q": "The surnames are identical. Which name comes first when sorted by given name: Mara Santos, Ana Santos, Bea Santos?",
+      "tl": "Magkakapareho ang apelyido. Sino ang mauuna ayon sa first name?",
+      "o": [
+        "They all tie",
+        "Ana Santos",
+        "Mara Santos",
+        "Bea Santos"
+      ],
+      "ot": [
+        "Tabla silang lahat",
+        "Ana Santos",
+        "Mara Santos",
+        "Bea Santos"
+      ],
+      "a": 1,
+      "e": "Ana comes before Bea and Mara.",
+      "et": "Nauuna si Ana kina Bea at Mara."
+    },
+    {
+      "id": 159,
+      "c": "cl",
+      "q": "Choose the correct numerical order from smallest to largest.",
+      "tl": "Alin ang tamang ayos mula sa pinakamaliit hanggang pinakamalaki?",
+      "o": [
+        "79, 97, 109, 120",
+        "120, 97, 109, 79",
+        "97, 79, 120, 109",
+        "79, 109, 97, 120"
+      ],
+      "ot": [
+        "79, 97, 109, 120",
+        "120, 97, 109, 79",
+        "97, 79, 120, 109",
+        "79, 109, 97, 120"
+      ],
+      "a": 0,
+      "e": "Compare numerical values rather than the first printed character.",
+      "et": "Halaga ng numero ang ikumpara sa numerical filing."
+    },
+    {
+      "id": 160,
+      "c": "cl",
+      "q": "Choose the exact copy of AX-0647-R.",
+      "tl": "Piliin ang eksaktong kopya ng AX-0647-R.",
+      "o": [
+        "AX-0647-P",
+        "AX-0647-R",
+        "AX-0467-R",
+        "AX-O647-R"
+      ],
+      "ot": [
+        "AX-0647-P",
+        "AX-0647-R",
+        "AX-0467-R",
+        "AX-O647-R"
+      ],
+      "a": 1,
+      "e": "Only AX-0647-R matches every letter, digit, and separator.",
+      "et": "Ang AX-0647-R lang ang tugma sa lahat ng letra, digit, at gitling."
+    },
+    {
+      "id": 161,
+      "c": "cl",
+      "q": "Original record: T-418, N. Flores, 27 units. Which copy has only a quantity error?",
+      "tl": "Orihinal na record ang T-418, N. Flores, 27 units. Alin ang may mali sa dami lamang?",
+      "o": [
+        "T-418, M. Flores, 27 units",
+        "T-418, N. Flores, 72 units",
+        "T-481, M. Flores, 72 units",
+        "T-481, N. Flores, 27 units"
+      ],
+      "ot": [
+        "T-418, M. Flores, 27 units",
+        "T-418, N. Flores, 72 units",
+        "T-481, M. Flores, 72 units",
+        "T-481, N. Flores, 27 units"
+      ],
+      "a": 1,
+      "e": "The ID and name match. The quantity was transposed from 27 to 72.",
+      "et": "Tugma ang ID at pangalan. Napagbaligtad ang 27 at naging 72."
+    },
+    {
+      "id": 162,
+      "c": "cl",
+      "q": "Which pair has identical reference numbers?",
+      "tl": "Aling pares ang may eksaktong magkaparehong reference number?",
+      "o": [
+        "Q10A / Q1OA",
+        "M-321 / M-321",
+        "N-235 / N-253",
+        "F7I0 / F710"
+      ],
+      "ot": [
+        "Q10A / Q1OA",
+        "M-321 / M-321",
+        "N-235 / N-253",
+        "F7I0 / F710"
+      ],
+      "a": 1,
+      "e": "M-321 appears identically on both sides.",
+      "et": "Eksaktong magkapareho ang M-321 sa dalawang panig."
+    },
+    {
+      "id": 163,
+      "c": "cl",
+      "q": "Choose the correctly spelled word for “make room for.”",
+      "tl": "Piliin ang tamang spelling ng English word na nangangahulugang “maglaan ng lugar para sa.”",
+      "o": [
+        "accommodate",
+        "accomodate",
+        "acommoddate",
+        "acommodate"
+      ],
+      "ot": [
+        "accommodate",
+        "accomodate",
+        "acommoddate",
+        "acommodate"
+      ],
+      "a": 0,
+      "e": "Accommodate has two c's and two m's.",
+      "et": "Dalawang c at dalawang m ang accommodate."
+    },
+    {
+      "id": 164,
+      "c": "cl",
+      "q": "Which sentence has a spelling error?",
+      "tl": "Aling English sentence ang may maling spelling?",
+      "o": [
+        "The clerk filed the forms.",
+        "The address is correct.",
+        "We recieved the parcel.",
+        "Please sign the receipt."
+      ],
+      "ot": [
+        "The clerk filed the forms.",
+        "The address is correct.",
+        "We recieved the parcel.",
+        "Please sign the receipt."
+      ],
+      "a": 2,
+      "e": "“Recieved” should be spelled “received.”",
+      "et": "Ang tamang spelling ay “received.”"
+    },
+    {
+      "id": 165,
+      "c": "cl",
+      "q": "Choose the correctly spelled English word.",
+      "tl": "Piliin ang English word na tama ang spelling.",
+      "o": [
+        "necessery",
+        "necesary",
+        "neccessary",
+        "necessary"
+      ],
+      "ot": [
+        "necessery",
+        "necesary",
+        "neccessary",
+        "necessary"
+      ],
+      "a": 3,
+      "e": "Necessary has one c and two s's.",
+      "et": "Isang c at dalawang s ang necessary."
+    },
+    {
+      "id": 166,
+      "c": "cl",
+      "q": "I put the envelopes over ___, beside the red tray.",
+      "tl": "Piliin ang tamang homophone para sa puwang.",
+      "o": [
+        "they're",
+        "there",
+        "there's",
+        "their"
+      ],
+      "ot": [
+        "they're",
+        "there",
+        "there's",
+        "their"
+      ],
+      "a": 1,
+      "e": "“There” refers to the location beside the tray.",
+      "et": "Ang “there” ay tumutukoy sa lugar sa tabi ng tray."
+    },
+    {
+      "id": 167,
+      "c": "cl",
+      "q": "The school ___ signed the letter.",
+      "tl": "Piliin ang salita para sa punong-guro na pumirma sa sulat.",
+      "o": [
+        "principal",
+        "principle",
+        "principel",
+        "principals"
+      ],
+      "ot": [
+        "principal",
+        "principle",
+        "principel",
+        "principals"
+      ],
+      "a": 0,
+      "e": "A principal is the head of a school. The sentence refers to one person.",
+      "et": "Principal ang tawag sa punong-guro at iisang tao ang tinutukoy."
+    },
+    {
+      "id": 168,
+      "c": "cl",
+      "q": "We ordered three boxes of ___ for the office.",
+      "tl": "Piliin ang English word para sa mga gamit sa pagsusulat sa opisina.",
+      "o": [
+        "stationery",
+        "stacionery",
+        "stationary",
+        "stationarity"
+      ],
+      "ot": [
+        "stationery",
+        "stacionery",
+        "stationary",
+        "stationarity"
+      ],
+      "a": 0,
+      "e": "Stationery means writing and office materials. Stationary means fixed in place.",
+      "et": "Stationery ang gamit sa pagsusulat. Stationary ang ibig sabihing hindi gumagalaw."
+    },
+    {
+      "id": 169,
+      "c": "cl",
+      "q": "Which code should be filed immediately after AB-019 when the available codes are AB-021, AB-020, and AB-110?",
+      "tl": "Alin ang kasunod agad ng AB-019 sa AB-021, AB-020, at AB-110?",
+      "o": [
+        "AB-020",
+        "AB-019",
+        "AB-021",
+        "AB-110"
+      ],
+      "ot": [
+        "AB-020",
+        "AB-019",
+        "AB-021",
+        "AB-110"
+      ],
+      "a": 0,
+      "e": "The prefix is the same, so compare the numeric suffixes. 020 is the smallest greater than 019.",
+      "et": "Pareho ang prefix, kaya 020 ang pinakamaliit na numerong mas mataas sa 019."
+    },
+    {
+      "id": 170,
+      "c": "cl",
+      "q": "Sorted by surname and then given name, which order is correct?",
+      "tl": "Kung apelyido muna at given name pagkatapos, alin ang tamang ayos?",
+      "o": [
+        "Bea Cruz, Dan Reyes, Mila Reyes",
+        "Bea Cruz, Mila Reyes, Dan Reyes",
+        "Mila Reyes, Dan Reyes, Bea Cruz",
+        "Dan Reyes, Bea Cruz, Mila Reyes"
+      ],
+      "ot": [
+        "Bea Cruz, Dan Reyes, Mila Reyes",
+        "Bea Cruz, Mila Reyes, Dan Reyes",
+        "Mila Reyes, Dan Reyes, Bea Cruz",
+        "Dan Reyes, Bea Cruz, Mila Reyes"
+      ],
+      "a": 0,
+      "e": "Cruz comes before Reyes. For the Reyes entries, Dan comes before Mila.",
+      "et": "Nauuna ang Cruz sa Reyes. Sa mga Reyes, nauuna si Dan kay Mila."
+    },
+    {
+      "id": 171,
+      "c": "cl",
+      "q": "Which record ID contains the letter O exactly once?",
+      "tl": "Aling record ID ang may letrang O nang eksaktong isang beses?",
+      "o": [
+        "D-000O-O",
+        "D-0O01",
+        "D-OO01",
+        "D-0001"
+      ],
+      "ot": [
+        "D-000O-O",
+        "D-0O01",
+        "D-OO01",
+        "D-0001"
+      ],
+      "a": 1,
+      "e": "D-0O01 has one letter O. A digit 0 counts separately.",
+      "et": "Iisa ang letrang O sa D-0O01. Iba rito ang digit na 0."
+    },
+    {
+      "id": 172,
+      "c": "cl",
+      "q": "Which word completes the sentence “___ bringing an extra folder”?",
+      "tl": "Aling word ang bubuo sa sentence na “___ bringing an extra folder”?",
+      "o": [
+        "Their",
+        "There",
+        "Theirs",
+        "They're"
+      ],
+      "ot": [
+        "Their",
+        "There",
+        "Theirs",
+        "They're"
+      ],
+      "a": 3,
+      "e": "“They're bringing” expands to “They are bringing.”",
+      "et": "Ang “They’re bringing” ay pinaikling “They are bringing.”"
+    },
+    {
+      "id": 173,
+      "c": "a",
+      "q": "Out of 160 forms, 24 need correction. What percent need correction?",
+      "tl": "Sa 160 form, 24 ang kailangang iwasto. Ilang porsiyento iyon?",
+      "o": [
+        "24%",
+        "12%",
+        "15%",
+        "18%"
+      ],
+      "ot": [
+        "24%",
+        "12%",
+        "15%",
+        "18%"
+      ],
+      "a": 2,
+      "e": "Divide 24 by 160 to get 0.15, or 15%.",
+      "et": "Hatiin ang 24 sa 160. Ang 0.15 ay 15%."
+    },
+    {
+      "id": 174,
+      "c": "a",
+      "q": "Green and blue folders are in a ratio of 3:5. There are 64 folders. How many are blue?",
+      "tl": "Ang ratio ng green at blue folders ay 3:5. Kung 64 lahat, ilan ang blue?",
+      "o": [
+        "24",
+        "48",
+        "32",
+        "40"
+      ],
+      "ot": [
+        "24",
+        "48",
+        "32",
+        "40"
+      ],
+      "a": 3,
+      "e": "Eight parts total means eight folders per part. Five parts give 40.",
+      "et": "Walong bahagi lahat kaya walo kada bahagi. Limang bahagi ay 40."
+    },
+    {
+      "id": 175,
+      "c": "a",
+      "q": "A vehicle travels 96 km in 1.5 hours at a constant speed. What is its speed?",
+      "tl": "Ang sasakyan ay bumiyahe ng 96 km sa 1.5 oras sa constant speed. Ano ang bilis nito?",
+      "o": [
+        "64 km/h",
+        "72 km/h",
+        "56 km/h",
+        "48 km/h"
+      ],
+      "ot": [
+        "64 km/h",
+        "72 km/h",
+        "56 km/h",
+        "48 km/h"
+      ],
+      "a": 0,
+      "e": "Speed is distance divided by time, so 96 ÷ 1.5 = 64 km/h.",
+      "et": "Hatiin ang 96 km sa 1.5 oras para makuha ang 64 km/h."
+    },
+    {
+      "id": 176,
+      "c": "a",
+      "q": "Four quiz scores average 82. Three scores are 75, 81, and 86. What is the fourth score?",
+      "tl": "Ang average ng apat na quiz ay 82. Tatlong score ang 75, 81, at 86. Ano ang ikaapat?",
+      "o": [
+        "78",
+        "84",
+        "86",
+        "82"
+      ],
+      "ot": [
+        "78",
+        "84",
+        "86",
+        "82"
+      ],
+      "a": 2,
+      "e": "The total is 328. The three scores total 242, leaving 86.",
+      "et": "Ang total ay 328. Ang tatlong score ay 242, kaya 86 ang natitira."
+    },
+    {
+      "id": 177,
+      "c": "n",
+      "q": "What is 3/8 + 1/4?",
+      "tl": "Ano ang 3/8 + 1/4?",
+      "o": [
+        "4/12",
+        "7/8",
+        "5/8",
+        "1/2"
+      ],
+      "ot": [
+        "4/12",
+        "7/8",
+        "5/8",
+        "1/2"
+      ],
+      "a": 2,
+      "e": "One quarter is 2/8. Add 3/8 and 2/8.",
+      "et": "Ang 1/4 ay 2/8. Idagdag ito sa 3/8."
+    },
+    {
+      "id": 178,
+      "c": "n",
+      "q": "A log shows 45 requests Monday, 57 Tuesday, and 51 Wednesday. How many more came Tuesday than Monday?",
+      "tl": "May 45 request noong Lunes, 57 noong Martes, at 51 noong Miyerkules. Ilan ang lamang ng Martes sa Lunes?",
+      "o": [
+        "102",
+        "12",
+        "18",
+        "6"
+      ],
+      "ot": [
+        "102",
+        "12",
+        "18",
+        "6"
+      ],
+      "a": 1,
+      "e": "Subtract Monday's 45 from Tuesday's 57.",
+      "et": "Ibawas ang 45 ng Lunes sa 57 ng Martes."
+    },
+    {
+      "id": 179,
+      "c": "a",
+      "q": "A ₱750 item is discounted by 20%. What is the sale price?",
+      "tl": "May 20% discount ang item na ₱750. Magkano ang sale price?",
+      "o": [
+        "₱600",
+        "₱730",
+        "₱150",
+        "₱550"
+      ],
+      "ot": [
+        "₱600",
+        "₱730",
+        "₱150",
+        "₱550"
+      ],
+      "a": 0,
+      "e": "The discount is ₱150, so subtract it from ₱750 to get ₱600.",
+      "et": "Ang discount ay ₱150. Ibawas sa ₱750 para makuha ang ₱600."
+    },
+    {
+      "id": 180,
+      "c": "n",
+      "q": "Which value is greatest?",
+      "tl": "Alin ang pinakamalaki?",
+      "o": [
+        "0.499",
+        "1/2",
+        "0.48",
+        "49%"
+      ],
+      "ot": [
+        "0.499",
+        "1/2",
+        "0.48",
+        "49%"
+      ],
+      "a": 1,
+      "e": "Rewrite all values as decimals. One-half is 0.500, the largest.",
+      "et": "Gawing decimal ang lahat. Pinakamalaki ang 1/2 na 0.500."
+    },
+    {
+      "id": 181,
+      "c": "s",
+      "q": "Find the next number: 4, 7, 13, 22, 34, __.",
+      "tl": "Hanapin ang kasunod na numero sa 4, 7, 13, 22, 34.",
+      "o": [
+        "49",
+        "46",
+        "52",
+        "47"
+      ],
+      "ot": [
+        "49",
+        "46",
+        "52",
+        "47"
+      ],
+      "a": 0,
+      "e": "The differences are 3, 6, 9, and 12. Add 15 next.",
+      "et": "Ang pagitan ay 3, 6, 9, at 12. Magdagdag ng 15 sa 34."
+    },
+    {
+      "id": 182,
+      "c": "s",
+      "q": "Find the next number: 81, 27, 9, 3, __.",
+      "tl": "Hanapin ang kasunod na numero sa 81, 27, 9, 3.",
+      "o": [
+        "2",
+        "0",
+        "6",
+        "1"
+      ],
+      "ot": [
+        "2",
+        "0",
+        "6",
+        "1"
+      ],
+      "a": 3,
+      "e": "Each term is the previous term divided by 3.",
+      "et": "Hinahati sa 3 ang bawat termino para makuha ang kasunod."
+    },
+    {
+      "id": 183,
+      "c": "cl",
+      "q": "Which document normally states what a buyer is being charged for?",
+      "tl": "Anong dokumento ang karaniwang naglilista ng mga sinisingil sa buyer?",
+      "o": [
+        "Meeting agenda",
+        "Invoice",
+        "Visitor log",
+        "Time sheet"
+      ],
+      "ot": [
+        "Agenda ng pulong",
+        "Invoice",
+        "Talaan ng bisita",
+        "Talaan ng oras"
+      ],
+      "a": 1,
+      "e": "An invoice lists the goods or services billed and the amounts charged.",
+      "et": "Nasa invoice ang produkto o serbisyo at ang halagang sinisingil."
+    },
+    {
+      "id": 184,
+      "c": "cl",
+      "q": "Which document can record that a shipment was received?",
+      "tl": "Aling dokumento ang maaaring magtala na natanggap ang shipment?",
+      "o": [
+        "Signed delivery receipt",
+        "Purchase request",
+        "Staff schedule",
+        "Call log"
+      ],
+      "ot": [
+        "Pinirmahang delivery receipt",
+        "Kahilingan sa pagbili",
+        "Schedule ng staff",
+        "Talaan ng tawag"
+      ],
+      "a": 0,
+      "e": "A signed delivery receipt can record receipt of a shipment.",
+      "et": "Maaaring patunayan ng pinirmahang delivery receipt ang pagtanggap sa shipment."
+    },
+    {
+      "id": 185,
+      "c": "cl",
+      "q": "A supplier leaves a callback number. What should the clerk do to verify the number?",
+      "tl": "Nag-iwan ng callback number ang supplier. Paano ito makukumpirma ng clerk?",
+      "o": [
+        "Guess any unclear digits.",
+        "Write only the last four digits.",
+        "Read the number back to the caller.",
+        "Ask a coworker to guess it."
+      ],
+      "ot": [
+        "Hulaan ang malabong digit.",
+        "Isulat lamang ang huling apat na digit.",
+        "Basahin ulit ang numero sa caller.",
+        "Ipahula sa katrabaho."
+      ],
+      "a": 2,
+      "e": "Reading the number back gives the caller a chance to correct each digit.",
+      "et": "Kapag binasa pabalik ang numero, maaaring itama ng caller ang maling digit."
+    },
+    {
+      "id": 186,
+      "c": "cl",
+      "q": "Which greeting identifies the office and offers help?",
+      "tl": "Aling pagbati ang nagpapakilala sa opisina at nag-aalok ng tulong?",
+      "o": [
+        "Hello, wait there.",
+        "Call again later.",
+        "Who is this?",
+        "Good morning, Records Office. How may I help you?"
+      ],
+      "ot": [
+        "Sandali lang.",
+        "Tumawag ka mamaya.",
+        "Sino ito?",
+        "Magandang umaga, Records Office. Paano ko po kayo matutulungan?"
+      ],
+      "a": 3,
+      "e": "The greeting gives the office name and invites the caller to state their concern.",
+      "et": "Binabanggit ng pagbati ang pangalan ng opisina at tinatanong ang kailangan ng caller."
+    },
+    {
+      "id": 187,
+      "c": "cl",
+      "q": "Which document is normally prepared by a buyer to specify items being ordered?",
+      "tl": "Anong dokumento ang karaniwang ginagawa ng buyer para ilista ang mga ino-order?",
+      "o": [
+        "Purchase order",
+        "Sales invoice",
+        "Attendance sheet",
+        "Delivery receipt"
+      ],
+      "ot": [
+        "Purchase order",
+        "Sales invoice",
+        "Attendance sheet",
+        "Delivery receipt"
+      ],
+      "a": 0,
+      "e": "A purchase order communicates what the buyer wants to buy.",
+      "et": "Nasa purchase order ang mga item na gustong bilhin ng buyer."
+    },
+    {
+      "id": 188,
+      "c": "cl",
+      "q": "Which call message lets the recipient return the call and understand its purpose?",
+      "tl": "Aling phone message ang may sapat na detalye para makatawag pabalik at malaman ang pakay?",
+      "o": [
+        "“Ana called.”",
+        "“Ana called at 2:00 about the pickup. Her callback number is on the message.”",
+        "“Call at 2:00.”",
+        "“Someone called.”"
+      ],
+      "ot": [
+        "“Tumawag si Ana.”",
+        "“Tumawag si Ana nang 2:00 tungkol sa pickup. Nasa message ang callback number niya.”",
+        "“Tumawag nang 2:00.”",
+        "“May tumawag.”"
+      ],
+      "a": 1,
+      "e": "The message includes the caller, time, purpose, and callback information.",
+      "et": "Nasa mensahe ang pangalan, oras, pakay, at callback information."
+    }
+  ],
+  "lessons": [
+    {
+      "t": "Mandate, Vision at Mission ng PAF",
+      "p": [
+        "Mandate: The Philippine Air Force (PAF) organizes, trains, equips and maintains forces to conduct prompt and sustained air operations to accomplish the AFP mission.",
+        "Vision: A professional and competent Air Force responsive to national security and development.",
+        "Mission: To organize, train, equip and provide forces in order to conduct prompt and sustained air operations to accomplish the AFP mission.",
+        "Source: PAF Citizen's Charter Handbook 2019 (1st Edition), p. 2."
+      ]
+    },
+    {
+      "t": "List of Services (Citizen's Charter 2019)",
+      "p": [
+        "Office of Ethical Standards and Public Accountability (OESPA): Submission of SALN (bulk only), p.7; Public Access/Photocopy/Certified True Copy of SALN, p.7-8; Disposition of Offenses under the Delineation of Functions of OESPA, p.9-11.",
+        "PAF Personnel Management Center: Online application for PAF Officer Candidate Course (p.15-20) and Candidate Soldier (p.21-25); Recruitment; Promotion; Compulsory or Optional Retirement and Separation; Resignation; Commutation of Leave Credits; Leave to be Spent Abroad; PAF Survivor Financial Assistance; PAF Mutual Relief System.",
+        "Office of the Air Force Provost Marshal: OAFPM Loan Clearance (p.42); Receiving of Complaint (p.43).",
+        "PAF One-Stop Shop DLO Clearance System, Office of the AC of AS for Personnel, A-1 (p.46).",
+        "Office of the Assistant Chief of Air Staff for Civil-Military Operations, OA-7: Civic Action, Environmental, Socio-Cultural Activities, Civil and Community Relation, Static and Kinetic Display, Film Recording, Public Information Support (p.50-60).",
+        "Office of the Air Judge Advocate: OAJA Clearance/Certification (p.64); Authentication of documents (p.65); Rendering legal advice (p.66).",
+        "Air Force Dental Service: Examination, Preventive Dentistry, Periodontics, Tooth Restoration, Tooth Extraction, Endodontics, Prosthodontics, Orthodontics (p.70-77).",
+        "PAF Finance Center: FILMS, Other Collateral claims (Combat, Instructor, Parachutist, Specialist Pay), Magna-Carta CE, Subsistence Allowance CE, Variable Claim, PAF Provident Fund Loan, Payment of Water and Light, Cash Advance Processing (p.82-94).",
+        "Air Force Medical Service: Emergency Medicine, Out-patient, Laboratory, Pharmacy, Radiology, Physical Therapy (p.99-104).",
+        "5213th Base Services Squadron, 520th Air Base Wing: BHBB Office, BFMO Clearance, Electric and Water Billing, Base Concessionaire Management (p.109-120).",
+        "Office of the Air Force Adjutant: Statement of Service (SOS) and Military Leave Record, Military Leave Record (F-30), AFP Identification Card (AFPIC), Copy of Administrative Orders using smartphones (p.123-127)."
+      ]
+    },
+    {
+      "t": "Disposition of Offenses under OESPA (steps and timelines)",
+      "p": [
+        "Office: Intel and Investigation Branch. Classification: Highly Technical. Type of transaction: Government to Citizen. Who may avail: All PAF personnel and civilian employees.",
+        "Requirements: Complaint Sheet; Military ID/Dependents ID/any government-issued ID; PSA documents (Marriage Certificate if married, Birth Certificate of Child) from the PSA.",
+        "1. Duty Investigator receives and logs the complaint: 2 minutes. Fees: none.",
+        "2. Initial interview and advice on the procedure: 2 hours.",
+        "3. Assist the client in filling up the complaint sheet: 1 hour.",
+        "4. Complainant submits affidavits and supporting documents within 5 working days. Investigator on case.",
+        "5. Respondent is summoned for mediation: 7 working days (Luzon) or 14 working days (Visayas and Mindanao).",
+        "6. If the parties settle amicably: 2 working days to accomplish the Written Deed of Agreement, Class E Allotment, Affidavit of Desistance and related documents.",
+        "7. Proceed to investigation: 60 working days upon filing of the complaint.",
+        "8. If mediation failed and the complainant insists, the respondent submits a Counter-Affidavit within 10 working days.",
+        "9. OESPA, PAF may recommend: dropped and closed (amicable settlement, lack of merit, insufficiency of evidence), demotion, or discharge from the military service: 7 working days.",
+        "10. SDF for the case recommendation is routed to different offices before approval or disapproval by CG, PAF: 15 working days.",
+        "11. Appeal can be done within 15 working days."
+      ]
+    },
+    {
+      "t": "Tungkol sa PAFGCT at AFPSAT",
+      "p": [
+        "Dalawang qualifying exam ang kailangan para sa PAF Officer Candidate Course at Basic Military Training: ang AFPSAT (Armed Forces of the Philippines Service Aptitude Test) at ang PAFGCT (Philippine Air Force General Classification Test).",
+        "Ayon sa topnotcher.ph, kailangang kunin ang PAFGCT sa bawat pag-apply, at ang mga Special Enlistment applicant na may PRC/CSC license ay exempted dito. Laging i-check ang opisyal na anunsyo ng PAF para sa pinakabagong requirements.",
+        "Ayon sa mga reviewer site, ang mga karaniwang paksa ay Philippine Constitution, general information, verbal, logical at quantitative reasoning, at current events. Hindi naglalabas ang AFP ng opisyal na breakdown ng exam."
+      ]
+    },
+    {
+      "t": "Mga ranggo ng opisyal (mababa hanggang mataas)",
+      "p": [
+        "Second Lieutenant, First Lieutenant, Captain, Major, Lieutenant Colonel, Colonel, Brigadier General, Major General, Lieutenant General, General."
+      ]
+    },
+    {
+      "t": "Mahahalagang batas at kaalaman",
+      "p": [
+        "1987 Constitution: ang supreme law ng Pilipinas. Article III ang Bill of Rights.",
+        "RA 6713: Code of Conduct and Ethical Standards for Public Officials and Employees.",
+        "Commonwealth Act No. 408: Articles of War.",
+        "Commander-in-Chief ng AFP: ang Pangulo. Ang tatlong major services: Army, Navy at Air Force.",
+        "Anibersaryo ng PAF: July 1."
+      ]
+    },
+    {
+      "t": "Mga tips sa pagsagot ng exam",
+      "p": [
+        "Magbasa ng buong tanong bago pumili. Alisin muna ang malinaliwanag na maling sagot.",
+        "Sa math, isulat ang computation. Sa series, hanapin ang pattern: dagdag, kaltas, kalamitan o parisukat.",
+        "Huwag magtagal sa isang tanong. Lumaktaw at balikan.",
+        "Mag-practice nang pa-timed at suriin ang mga maling sagot sa resulta ng quiz."
+      ]
+    },
+    {
+      "t": "Filipino: Wika at Pag-unawa",
+      "p": [
+        "Pangngalan: ngalan ng tao, bagay, hayop, lugar o pangyayari. Panghalip: pamalit sa pangngalan.",
+        "Pandiwa: kilos o kalagayan. Pang-uri: naglalarawan sa pangngalan o panghalip.",
+        "Kasingkahulugan: magkatulad ang diwa. Kasalungat: magkaiba o magkasalungat ang diwa.",
+        "Ng: pananda ng layon o pagmamay-ari. Nang: maaaring gamitin sa paglalarawan kung paano ginawa ang kilos.",
+        "Pag-unawa: basahin ang buong teksto at hanapin ang malinaw na ebidensya bago sumagot."
+      ]
+    },
+    {
+      "t": "Logical Reasoning / Lohikal na Pangangatwiran",
+      "p": [
+        "Deduction: apply a general rule to a specific case. Ilapat ang pangkalahatang tuntunin sa partikular na kaso.",
+        "Some does not mean all. Ang ilan ay hindi katumbas ng lahat.",
+        "Ordering: draw a diagram to compare position or height. Gumuhit ng diagram para sa pagkakasunod.",
+        "Letter patterns: count alphabet positions and examine the differences. Bilangin ang pagitan ng mga letra."
+      ]
+    },
+    {
+      "t": "Arithmetic Reasoning / Aritmetikong Pangangatwiran",
+      "p": [
+        "Percentage = part ÷ whole × 100. Porsiyento = bahagi ÷ kabuuan × 100.",
+        "Distance = speed × time. Layo = bilis × oras.",
+        "Ratio: divide by the total number of parts, then multiply by the required share. Hatiin sa kabuuang bahagi at i-multiply sa hinahanap.",
+        "Average = sum ÷ number of values. Average = kabuuan ÷ dami ng halaga.",
+        "Work problems: workers × time is constant when all work at equal individual rates and the task is unchanged."
+      ]
+    },
+    {
+      "t": "Number Series / Pagkakasunod-sunod ng Numero",
+      "p": [
+        "Arithmetic sequence: constant difference, e.g. 5, 10, 15, 20, 25. Pare-pareho ang idinadagdag.",
+        "Geometric sequence: constant ratio, e.g. 2, 6, 18, 54, 162. Pare-pareho ang multiplier.",
+        "Check increasing differences, squares, cubes, prime numbers and alternating patterns. Suriin ang mga posibleng pattern.",
+        "Fibonacci: each new term is the sum of the previous two, e.g. 1, 1, 2, 3, 5, 8, 13."
+      ]
+    },
+    {
+      "t": "Vocabulary in Context and Word Parts",
+      "p": [
+        "Basahin ang buong pangungusap at hanapin ang clue bago pumili ng kahulugan. Halimbawa, kung may “although,” maaaring magkasalungat ang ideya sa dalawang bahagi.",
+        "Ang prefix na pre- ay “bago,” gaya ng prepay. Ang suffix na -less ay “walang,” gaya ng tireless. Gamitin ang word parts kasama ng context."
+      ]
+    },
+    {
+      "t": "Word Analogies",
+      "p": [
+        "Sabihin muna ang relasyon ng unang pares bilang pangungusap. Halimbawa, “A glove covers a hand,” kaya ang pares na tugma ay “A sock covers a foot.”",
+        "Panatilihin ang direksiyon. Ang puppy ay batang dog, kaya ang katapat ng puppy ay kitten kung cat ang ikalawang hayop."
+      ]
+    },
+    {
+      "t": "Grammar and Correct Usage",
+      "p": [
+        "Hanapin ang pangunahing subject bago piliin ang verb. Sa “The list of names is ready,” singular ang list.",
+        "Panatilihing pare-pareho ang anyo sa isang listahan. Gamitin ang “to read, to write, and to revise” o “reading, writing, and revising.”"
+      ]
+    },
+    {
+      "t": "Reading Comprehension",
+      "p": [
+        "Ang main idea ang sentrong punto ng buong talata. Ang supporting detail ay partikular na halimbawa o ebidensiya.",
+        "Sa inference, piliin ang konklusyong sinusuportahan ng teksto. Balikan ang eksaktong linya bago tanggapin ang isang sagot."
+      ]
+    },
+    {
+      "t": "Percentages, Ratios, and Rates",
+      "p": [
+        "Sa percentage, ang bahagi ay percent × kabuuan. Halimbawa, 15% ng 240 ay 0.15 × 240 = 36.",
+        "Sa ratio na 2:3, may limang kabuuang bahagi. Sa rate, isulat ang unit sa bawat hakbang, gaya ng kilometro kada oras."
+      ]
+    },
+    {
+      "t": "Averages, Fractions, and Tables",
+      "p": [
+        "Ang average ay total na hinati sa dami. Kung alam ang average at dami, imultiply ang dalawa para makuha ang total.",
+        "Sa pag-add ng fractions, gumamit ng common denominator. Sa table, basahin muna ang headings at units bago ikumpara ang values."
+      ]
+    },
+    {
+      "t": "Deductions and Ordering",
+      "p": [
+        "Sa “All A are B,” anumang A ay B. Ang pagbaliktad nito ay nangangailangan ng dagdag na impormasyon.",
+        "Sa ordering question, gumuhit ng puwesto at itala ang bawat “before,” “after,” at “immediately before.”"
+      ]
+    },
+    {
+      "t": "World History Foundations",
+      "p": [
+        "Ang Renaissance sa Europa ay iniuugnay sa muling interes sa Greek at Roman learning at sa pag-unlad ng sining.",
+        "Ang Industrial Revolution ay nagpalawak ng paggamit ng makina at factory production. Ihambing ang bawat panahon ayon sa pangunahing pagbabago nito."
+      ]
+    },
+    {
+      "t": "Clerical Aptitude: Alphabetical and Numerical Filing",
+      "p": [
+        "Para sa mga tanong sa set na ito, ayusin ang personal names gamit ang surname, saka given name, at saka middle initial kung kailangan.",
+        "Sa numerical filing, gamitin ang value ng numero. Ang 98 ay nauuna sa 102."
+      ]
+    },
+    {
+      "t": "Clerical Aptitude: Comparing and Sorting Records",
+      "p": [
+        "Sa exact-match questions, ihambing ang bawat character mula kaliwa pakanan. Pansinin ang 0 at O, ang 1 at I, at ang baligtad na digit gaya ng 46 at 64.",
+        "Kapag may review list, suriin ang ID at pangalan sa parehong row bago markahan ang sagot."
+      ]
+    },
+    {
+      "t": "Clerical Aptitude: Spelling and Error Detection",
+      "p": [
+        "Basahin ang buong salita at suriin ang double consonants. Halimbawa, dalawang c at dalawang m ang accommodate.",
+        "Sa error detection, timbangin ang bawat pagpipilian bago isumite. Kapag may opsyong “No error,” gamitin iyon kung tama ang lahat ng ipinapasuring salita."
+      ]
+    },
+    {
+      "t": "Clerical Aptitude: Homophones",
+      "p": [
+        "Ang their ay nagpapakita ng pagmamay-ari, ang there ay tumutukoy sa lugar, at ang they’re ay “they are.”",
+        "Ang principal ay maaaring tumukoy sa head ng school. Ang principle ay isang tuntunin o paniniwala. Gamitin ang kahulugan para pumili."
+      ]
+    },
+    {
+      "t": "Clerical Aptitude: Office Documents and Calls",
+      "p": [
+        "Sa karaniwang office workflow, ang purchase order ay nagtatala ng order ng buyer, ang invoice ay nagtatala ng sinisingil, at ang delivery receipt ay nagtatala ng pagtanggap ng delivery.",
+        "Sa phone message, itala ang pangalan ng caller, callback number, oras, at pakay. Basahin pabalik ang numero para makumpirma ito."
+      ]
+    }
+  ],
+  "announcement": ""
+}
